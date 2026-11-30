@@ -6,6 +6,16 @@ WorkforceIQ is a portfolio-grade HR SaaS demonstration built with React, FastAPI
 
 > All employee data is **synthetic demonstration data**. No real personal information is included.
 
+## Live demo
+
+Temporary public tunnel URLs for this running demonstration:
+
+- Frontend: https://double-cut-represents-mental.trycloudflare.com
+- Backend API docs: https://everyone-psp-isle-sol.trycloudflare.com/docs
+- Backend health: https://everyone-psp-isle-sol.trycloudflare.com/api/health
+
+These tunnels are account-less and temporary; they remain available only while the local machine and tunnel processes are running.
+
 ---
 
 ## 1. Project introduction
@@ -254,7 +264,7 @@ Administrator: admin@workforceiq.local / <generated-password>
 HR Manager: hr@workforceiq.local / <generated-password>
 ```
 
-Open `http://localhost:5173`, enter one of those email/password pairs and sign in.
+Open `http://localhost:5173`, or the temporary public frontend URL listed under **Live demo**, then enter one of those email/password pairs and sign in.
 
 To choose your own demo passwords before seeding:
 
