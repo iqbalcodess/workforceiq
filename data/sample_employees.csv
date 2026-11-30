@@ -1,0 +1,651 @@
+employee_id,full_name,email,phone,department_name,designation,joining_date,employment_status,salary,gender,age,experience_years,education,work_location,job_satisfaction,overtime,years_at_company,performance_rating,attrition
+WFI-0001,Diya Mehta,employee0001@example.com,+1-555-1001,Product,Business Analyst,2025-10-25,Active,90300.0,Male,33,1.1,Bachelor of Arts,Bengaluru,3,False,1.1,4.0,False
+WFI-0002,Kabir Singh,employee0002@example.com,+1-555-1002,Sales,Sales Executive,2023-09-19,Active,90000.0,Male,37,4.9,PhD,Remote,3,False,3.2,2.9,False
+WFI-0003,Ananya Rao,employee0003@example.com,+1-555-1003,Product,Business Analyst,2020-08-12,Active,127100.0,Male,38,11.2,Bachelor of Arts,Bengaluru,3,False,6.3,3.9,False
+WFI-0004,Riya Desai,employee0004@example.com,+1-555-1004,Product,Associate Product Manager,2026-11-30,Terminated,100400.0,Female,30,0,Bachelor of Science,Toronto,2,False,0,5,True
+WFI-0005,Arnav Verma,employee0005@example.com,+1-555-1005,Design,UI Designer,2023-08-13,Active,116200.0,Male,42,11.8,Bachelor of Arts,London,2,False,3.3,3.8,False
+WFI-0006,Sanya Nair,employee0006@example.com,+1-555-1006,Customer Success,Support Specialist,2025-02-11,Terminated,80000.0,Male,36,4.6,Bachelor of Arts,Bengaluru,4,False,1.8,2.9,True
+WFI-0007,Vivaan Chatterjee,employee0007@example.com,+1-555-1007,Customer Success,Support Specialist,2022-04-25,Active,85200.0,Male,35,4.6,MBA,Austin,3,False,4.6,3.8,False
+WFI-0008,Ira Iyer,employee0008@example.com,+1-555-1008,Customer Success,Support Specialist,2026-11-30,Active,64100.0,Male,33,0,Bachelor of Technology,New York,1,False,0,2.8,False
+WFI-0009,Reyansh Bose,employee0009@example.com,+1-555-1009,Engineering,QA Engineer,2026-11-30,Active,79700.0,Female,24,0,Bachelor of Arts,Remote,3,False,0,5,False
+WFI-0010,Nisha Patel,employee0010@example.com,+1-555-1010,Operations,Process Analyst,2025-04-25,Active,72900.0,Male,26,1.6,MBA,Toronto,2,True,1.6,2.9,False
+WFI-0011,Kiran Kapoor,employee0011@example.com,+1-555-1011,Design,UX Designer,2026-11-30,Active,78800.0,Male,27,0,Bachelor of Technology,Bengaluru,3,False,0,4.8,False
+WFI-0012,Aarav Sharma,employee0012@example.com,+1-555-1012,Operations,Process Analyst,2019-07-08,Active,95800.0,Male,37,9.6,Bachelor of Technology,Bengaluru,3,True,7.4,2.9,False
+WFI-0013,Diya Mehta,employee0013@example.com,+1-555-1013,Sales,Business Development Manager,2026-09-18,Active,88000.0,Female,29,4.3,Bachelor of Technology,Bengaluru,3,False,0.2,3.1,False
+WFI-0014,Kabir Singh,employee0014@example.com,+1-555-1014,Marketing,Content Strategist,2022-06-01,Active,82600.0,Male,33,4.5,Bachelor of Science,San Francisco,3,False,4.5,2.8,False
+WFI-0015,Ananya Rao,employee0015@example.com,+1-555-1015,Engineering,Software Engineer,2025-11-30,Active,135200.0,Male,39,11.2,Bachelor of Technology,Remote,3,False,1.0,2.9,False
+WFI-0016,Riya Desai,employee0016@example.com,+1-555-1016,Marketing,Content Strategist,2025-08-13,Terminated,75500.0,Male,32,1.3,PhD,Austin,1,False,1.3,1.8,True
+WFI-0017,Arnav Verma,employee0017@example.com,+1-555-1017,Product,Business Analyst,2021-10-25,Active,103900.0,Female,32,5.1,Bachelor of Technology,London,1,False,5.1,5,False
+WFI-0018,Sanya Nair,employee0018@example.com,+1-555-1018,Product,Product Manager,2026-08-13,Active,111200.0,Male,37,4.2,PhD,New York,3,False,0.3,4.2,False
+WFI-0019,Vivaan Chatterjee,employee0019@example.com,+1-555-1019,Finance,Finance Manager,2026-11-30,Active,75300.0,Male,27,0,Master of Science,Remote,1,False,0,3.2,False
+WFI-0020,Ira Iyer,employee0020@example.com,+1-555-1020,Engineering,DevOps Engineer,2023-04-26,Active,118500.0,Female,33,9.4,Bachelor of Science,London,2,True,3.6,3.0,False
+WFI-0021,Reyansh Bose,employee0021@example.com,+1-555-1021,Human Resources,People Operations Lead,2026-01-06,Active,67000.0,Female,31,0.9,Bachelor of Technology,London,1,False,0.9,3.0,False
+WFI-0022,Nisha Patel,employee0022@example.com,+1-555-1022,Customer Success,Support Specialist,2026-11-30,Active,56700.0,Male,25,0,PhD,London,2,True,0,4.1,False
+WFI-0023,Kiran Kapoor,employee0023@example.com,+1-555-1023,Engineering,Software Engineer,2024-05-31,Active,97200.0,Male,28,4.2,Master of Science,London,2,False,2.5,4.1,False
+WFI-0024,Aarav Sharma,employee0024@example.com,+1-555-1024,Sales,Sales Manager,2024-07-07,On Leave,81200.0,Male,31,2.4,Bachelor of Arts,Austin,3,True,2.4,3.9,False
+WFI-0025,Diya Mehta,employee0025@example.com,+1-555-1025,Human Resources,HR Executive,2023-09-19,Active,83000.0,Male,33,5.3,MBA,Bengaluru,3,False,3.2,1,False
+WFI-0026,Kabir Singh,employee0026@example.com,+1-555-1026,Customer Success,Customer Success Lead,2026-09-18,Active,82700.0,Male,42,9.0,Master of Science,Remote,3,False,0.2,3.1,False
+WFI-0027,Ananya Rao,employee0027@example.com,+1-555-1027,Marketing,Marketing Manager,2020-04-25,Active,108000.0,Male,43,9.5,PhD,Remote,3,False,6.6,3.1,False
+WFI-0028,Riya Desai,employee0028@example.com,+1-555-1028,Engineering,Senior Software Engineer,2021-06-01,Active,103100.0,Male,29,5.5,Bachelor of Science,San Francisco,3,False,5.5,3.8,False
+WFI-0029,Arnav Verma,employee0029@example.com,+1-555-1029,Product,Business Analyst,2026-11-30,Active,94700.0,Male,31,0,MBA,Remote,3,False,0,4.8,False
+WFI-0030,Sanya Nair,employee0030@example.com,+1-555-1030,Finance,Financial Analyst,2019-01-06,Active,141100.0,Male,49,17.6,MBA,Bengaluru,3,True,7.9,3.0,False
+WFI-0031,Vivaan Chatterjee,employee0031@example.com,+1-555-1031,Finance,Accountant,2019-04-26,Active,115600.0,Male,40,8.2,MBA,London,3,False,7.6,3.9,False
+WFI-0032,Ira Iyer,employee0032@example.com,+1-555-1032,Finance,Financial Analyst,2024-02-12,Terminated,86900.0,Male,31,2.8,MBA,Bengaluru,2,False,2.8,3.8,True
+WFI-0033,Reyansh Bose,employee0033@example.com,+1-555-1033,Engineering,DevOps Engineer,2026-09-18,Active,111700.0,Female,32,5.1,Master of Science,New York,4,False,0.2,5,False
+WFI-0034,Nisha Patel,employee0034@example.com,+1-555-1034,Human Resources,Talent Acquisition Specialist,2022-06-01,Active,110900.0,Female,38,12.2,Bachelor of Technology,Austin,3,False,4.5,3.2,False
+WFI-0035,Kiran Kapoor,employee0035@example.com,+1-555-1035,Marketing,Marketing Manager,2022-07-07,Terminated,98500.0,Female,38,9.6,Bachelor of Science,Bengaluru,1,False,4.4,2.8,True
+WFI-0036,Aarav Sharma,employee0036@example.com,+1-555-1036,Sales,Account Manager,2024-01-06,Active,90100.0,Female,34,6.0,MBA,Austin,2,True,2.9,4.8,False
+WFI-0037,Diya Mehta,employee0037@example.com,+1-555-1037,Finance,Finance Manager,2023-12-01,Terminated,95200.0,Male,29,3.0,Bachelor of Science,London,1,False,3.0,1.1,True
+WFI-0038,Kabir Singh,employee0038@example.com,+1-555-1038,Marketing,SEO Specialist,2022-06-01,Active,89100.0,Male,36,4.5,Bachelor of Arts,Remote,3,False,4.5,3.1,False
+WFI-0039,Ananya Rao,employee0039@example.com,+1-555-1039,Finance,Payroll Specialist,2022-02-11,Terminated,104000.0,Female,30,4.8,Bachelor of Technology,Remote,2,True,4.8,5,True
+WFI-0040,Riya Desai,employee0040@example.com,+1-555-1040,Sales,Sales Executive,2023-06-01,Active,80000.0,Female,32,3.5,PhD,Bengaluru,4,True,3.5,4.0,False
+WFI-0041,Arnav Verma,employee0041@example.com,+1-555-1041,Customer Success,Customer Success Lead,2024-09-18,Active,81100.0,Female,36,6.1,Master of Science,Toronto,2,False,2.2,4.0,False
+WFI-0042,Sanya Nair,employee0042@example.com,+1-555-1042,Design,UX Designer,2021-01-06,Terminated,86500.0,Male,33,5.9,Bachelor of Technology,London,1,True,5.9,3.1,True
+WFI-0043,Vivaan Chatterjee,employee0043@example.com,+1-555-1043,Sales,Sales Manager,2023-08-13,Active,101400.0,Male,38,8.0,Master of Science,London,2,False,3.3,2.8,False
+WFI-0044,Ira Iyer,employee0044@example.com,+1-555-1044,Engineering,Senior Software Engineer,2026-11-30,Terminated,78800.0,Male,24,0,MBA,Austin,4,True,0,4.0,True
+WFI-0045,Reyansh Bose,employee0045@example.com,+1-555-1045,Human Resources,People Operations Lead,2026-08-13,Active,108400.0,Female,44,10.9,PhD,Austin,4,False,0.3,2.2,False
+WFI-0046,Nisha Patel,employee0046@example.com,+1-555-1046,Data & Analytics,Business Intelligence Analyst,2021-04-25,Active,125700.0,Male,37,8.8,MBA,New York,3,False,5.6,3.2,False
+WFI-0047,Kiran Kapoor,employee0047@example.com,+1-555-1047,Operations,Logistics Coordinator,2026-09-18,Active,105900.0,Male,41,13.0,Master of Science,Toronto,3,False,0.2,3.0,False
+WFI-0048,Aarav Sharma,employee0048@example.com,+1-555-1048,Marketing,Marketing Executive,2024-05-31,Terminated,75800.0,Non-binary,34,2.5,Bachelor of Arts,New York,1,False,2.5,2.0,True
+WFI-0049,Diya Mehta,employee0049@example.com,+1-555-1049,Human Resources,People Operations Lead,2025-04-25,Terminated,67700.0,Prefer not to say,27,2.3,Bachelor of Arts,Remote,3,True,1.6,3.8,True
+WFI-0050,Kabir Singh,employee0050@example.com,+1-555-1050,Product,Business Analyst,2025-06-01,Active,118000.0,Male,34,5.7,MBA,San Francisco,3,False,1.5,3.1,False
+WFI-0051,Ananya Rao,employee0051@example.com,+1-555-1051,Product,Associate Product Manager,2024-10-24,Active,99100.0,Female,26,2.1,PhD,Remote,1,False,2.1,2.9,False
+WFI-0052,Riya Desai,employee0052@example.com,+1-555-1052,Engineering,Engineering Manager,2025-01-06,Terminated,87900.0,Female,35,2.1,MBA,Bengaluru,2,True,1.9,3.0,True
+WFI-0053,Arnav Verma,employee0053@example.com,+1-555-1053,Engineering,Senior Software Engineer,2020-04-25,Active,119200.0,Male,39,7.7,MBA,Remote,1,True,6.6,4.9,False
+WFI-0054,Sanya Nair,employee0054@example.com,+1-555-1054,Engineering,Engineering Manager,2024-11-30,On Leave,159700.0,Female,49,18.6,Bachelor of Technology,San Francisco,4,False,2.0,5,False
+WFI-0055,Vivaan Chatterjee,employee0055@example.com,+1-555-1055,Product,Business Analyst,2020-03-19,Active,113400.0,Male,37,7.5,Bachelor of Arts,London,4,False,6.7,3.1,False
+WFI-0056,Ira Iyer,employee0056@example.com,+1-555-1056,Sales,Business Development Manager,2023-09-19,Active,70100.0,Female,27,3.2,PhD,Austin,3,True,3.2,3.0,False
+WFI-0057,Reyansh Bose,employee0057@example.com,+1-555-1057,Design,Design Lead,2021-02-11,Active,109100.0,Female,41,10.0,MBA,Remote,4,False,5.8,4.0,False
+WFI-0058,Nisha Patel,employee0058@example.com,+1-555-1058,Product,Product Owner,2022-09-18,Active,128500.0,Female,44,10.9,MBA,San Francisco,3,False,4.2,3.1,False
+WFI-0059,Kiran Kapoor,employee0059@example.com,+1-555-1059,Marketing,Content Strategist,2022-04-25,Active,85600.0,Male,38,4.6,PhD,Bengaluru,3,False,4.6,3.0,False
+WFI-0060,Aarav Sharma,employee0060@example.com,+1-555-1060,Product,Product Manager,2019-07-08,Terminated,123400.0,Male,37,10.8,Bachelor of Technology,San Francisco,3,False,7.4,3.1,True
+WFI-0061,Diya Mehta,employee0061@example.com,+1-555-1061,Finance,Payroll Specialist,2026-09-18,Active,107900.0,Male,43,9.7,Bachelor of Technology,Remote,4,False,0.2,3.0,False
+WFI-0062,Kabir Singh,employee0062@example.com,+1-555-1062,Customer Success,Customer Success Manager,2016-08-12,Terminated,117800.0,Female,37,10.3,Master of Science,Austin,2,False,10.3,3.1,True
+WFI-0063,Ananya Rao,employee0063@example.com,+1-555-1063,Customer Success,Support Specialist,2018-11-30,Terminated,90300.0,Male,41,8.0,Bachelor of Science,London,2,False,8.0,2.9,True
+WFI-0064,Riya Desai,employee0064@example.com,+1-555-1064,Design,Design Lead,2024-03-19,Active,95800.0,Female,39,5.4,PhD,Austin,3,False,2.7,4.0,False
+WFI-0065,Arnav Verma,employee0065@example.com,+1-555-1065,Customer Success,Customer Success Lead,2021-11-30,Active,88100.0,Male,38,5.0,Bachelor of Science,Remote,3,False,5.0,3.0,False
+WFI-0066,Sanya Nair,employee0066@example.com,+1-555-1066,Data & Analytics,Analytics Manager,2025-01-06,Active,80400.0,Male,34,1.9,Bachelor of Technology,New York,3,False,1.9,4.9,False
+WFI-0067,Vivaan Chatterjee,employee0067@example.com,+1-555-1067,Sales,Business Development Manager,2019-09-19,Terminated,116600.0,Female,41,10.9,Bachelor of Science,Bengaluru,3,True,7.2,4.8,True
+WFI-0068,Ira Iyer,employee0068@example.com,+1-555-1068,Human Resources,HR Executive,2026-09-18,Terminated,81500.0,Non-binary,27,1.3,Bachelor of Technology,Remote,3,True,0.2,1.9,True
+WFI-0069,Reyansh Bose,employee0069@example.com,+1-555-1069,Human Resources,Talent Acquisition Specialist,2020-02-12,Active,121100.0,Female,40,12.3,PhD,Remote,1,False,6.8,4.2,False
+WFI-0070,Nisha Patel,employee0070@example.com,+1-555-1070,Customer Success,Customer Success Manager,2024-02-12,Active,77800.0,Male,28,2.8,MBA,Austin,4,True,2.8,4.1,False
+WFI-0071,Kiran Kapoor,employee0071@example.com,+1-555-1071,Product,Business Analyst,2024-02-12,Active,105900.0,Female,35,2.8,PhD,Toronto,3,True,2.8,2.8,False
+WFI-0072,Aarav Sharma,employee0072@example.com,+1-555-1072,Marketing,Content Strategist,2026-09-18,Terminated,85400.0,Female,34,4.5,Bachelor of Arts,London,2,False,0.2,2.0,True
+WFI-0073,Diya Mehta,employee0073@example.com,+1-555-1073,Finance,Financial Analyst,2025-07-07,Active,88000.0,Male,32,4.1,Master of Science,New York,1,False,1.4,4.0,False
+WFI-0074,Kabir Singh,employee0074@example.com,+1-555-1074,Finance,Payroll Specialist,2026-09-18,Terminated,90000.0,Female,37,5.8,Master of Science,Bengaluru,1,True,0.2,4.0,True
+WFI-0075,Ananya Rao,employee0075@example.com,+1-555-1075,Marketing,SEO Specialist,2023-03-20,Active,70800.0,Female,34,3.7,Bachelor of Arts,Remote,1,True,3.7,4.2,False
+WFI-0076,Riya Desai,employee0076@example.com,+1-555-1076,Customer Success,Customer Success Lead,2024-07-07,Active,69500.0,Female,28,3.7,Bachelor of Science,Bengaluru,4,False,2.4,3.8,False
+WFI-0077,Arnav Verma,employee0077@example.com,+1-555-1077,Customer Success,Customer Success Lead,2021-11-30,Active,124300.0,Prefer not to say,40,14.1,Bachelor of Science,Remote,4,False,5.0,5,False
+WFI-0078,Sanya Nair,employee0078@example.com,+1-555-1078,Human Resources,HR Executive,2019-03-20,Terminated,130400.0,Female,45,17.1,PhD,Bengaluru,2,True,7.7,3.8,True
+WFI-0079,Vivaan Chatterjee,employee0079@example.com,+1-555-1079,Customer Success,Customer Success Lead,2020-05-31,Terminated,88800.0,Prefer not to say,40,8.8,Master of Science,Remote,1,False,6.5,2.0,True
+WFI-0080,Ira Iyer,employee0080@example.com,+1-555-1080,Product,Business Analyst,2023-06-01,Active,105200.0,Female,30,3.7,Bachelor of Science,Remote,4,True,3.5,3.0,False
+WFI-0081,Reyansh Bose,employee0081@example.com,+1-555-1081,Marketing,Marketing Executive,2025-01-06,Active,77000.0,Prefer not to say,30,1.9,Bachelor of Arts,New York,4,False,1.9,5,False
+WFI-0082,Nisha Patel,employee0082@example.com,+1-555-1082,Customer Success,Support Specialist,2024-08-12,Active,86600.0,Female,35,8.4,Master of Science,Austin,2,False,2.3,3.1,False
+WFI-0083,Kiran Kapoor,employee0083@example.com,+1-555-1083,Human Resources,HR Executive,2024-01-06,Terminated,89500.0,Female,28,2.9,Bachelor of Arts,New York,1,True,2.9,3.8,True
+WFI-0084,Aarav Sharma,employee0084@example.com,+1-555-1084,Engineering,Engineering Manager,2018-07-07,Terminated,119000.0,Male,35,8.4,Bachelor of Arts,Austin,4,False,8.4,3.0,True
+WFI-0085,Diya Mehta,employee0085@example.com,+1-555-1085,Operations,Logistics Coordinator,2023-10-25,Active,81900.0,Male,36,5.9,Bachelor of Technology,Bengaluru,4,False,3.1,3.1,False
+WFI-0086,Kabir Singh,employee0086@example.com,+1-555-1086,Operations,Operations Executive,2023-06-01,Active,82900.0,Male,31,5.7,Master of Science,San Francisco,3,False,3.5,2.8,False
+WFI-0087,Ananya Rao,employee0087@example.com,+1-555-1087,Operations,Operations Executive,2019-02-12,Active,99200.0,Female,41,11.8,MBA,Toronto,4,False,7.8,4.1,False
+WFI-0088,Riya Desai,employee0088@example.com,+1-555-1088,Human Resources,People Operations Lead,2019-08-13,On Leave,103800.0,Female,40,7.9,PhD,Toronto,3,False,7.3,4.0,False
+WFI-0089,Arnav Verma,employee0089@example.com,+1-555-1089,Finance,Financial Analyst,2026-09-18,On Leave,108700.0,Male,36,11.1,PhD,Toronto,4,False,0.2,4.0,False
+WFI-0090,Sanya Nair,employee0090@example.com,+1-555-1090,Marketing,Marketing Executive,2024-08-12,Terminated,83800.0,Female,36,4.0,PhD,Austin,1,False,2.3,3.0,True
+WFI-0091,Vivaan Chatterjee,employee0091@example.com,+1-555-1091,Marketing,Marketing Executive,2026-06-01,Terminated,93400.0,Female,30,5.0,Bachelor of Science,Remote,4,False,0.5,3.1,True
+WFI-0092,Ira Iyer,employee0092@example.com,+1-555-1092,Marketing,SEO Specialist,2022-09-18,Active,76400.0,Female,35,4.2,Bachelor of Arts,Austin,3,False,4.2,2.8,False
+WFI-0093,Reyansh Bose,employee0093@example.com,+1-555-1093,Engineering,DevOps Engineer,2022-09-18,Active,117400.0,Male,32,8.0,Bachelor of Science,Toronto,3,True,4.2,3.1,False
+WFI-0094,Nisha Patel,employee0094@example.com,+1-555-1094,Data & Analytics,Business Intelligence Analyst,2026-11-30,Active,74800.0,Female,24,0,PhD,Bengaluru,2,False,0,3.1,False
+WFI-0095,Kiran Kapoor,employee0095@example.com,+1-555-1095,Product,Product Manager,2021-07-07,Active,97600.0,Female,30,5.4,Bachelor of Science,Bengaluru,3,False,5.4,1.9,False
+WFI-0096,Aarav Sharma,employee0096@example.com,+1-555-1096,Sales,Business Development Manager,2024-03-19,Terminated,113900.0,Male,44,15.5,Bachelor of Arts,Austin,4,True,2.7,2.2,True
+WFI-0097,Diya Mehta,employee0097@example.com,+1-555-1097,Product,Product Owner,2026-09-18,Active,110500.0,Female,36,8.0,Bachelor of Science,San Francisco,3,False,0.2,4.0,False
+WFI-0098,Kabir Singh,employee0098@example.com,+1-555-1098,Operations,Operations Executive,2026-09-18,Active,100200.0,Male,44,13.8,MBA,New York,3,False,0.2,3.0,False
+WFI-0099,Ananya Rao,employee0099@example.com,+1-555-1099,Human Resources,People Operations Lead,2025-03-20,Active,93700.0,Female,37,8.2,Master of Science,Remote,4,True,1.7,3.0,False
+WFI-0100,Riya Desai,employee0100@example.com,+1-555-1100,Operations,Process Analyst,2020-08-12,On Leave,88600.0,Prefer not to say,31,6.3,MBA,Toronto,4,False,6.3,4.0,False
+WFI-0101,Arnav Verma,employee0101@example.com,+1-555-1101,Design,UX Designer,2026-11-30,Terminated,66300.0,Male,32,0,Bachelor of Technology,Austin,3,False,0,5,True
+WFI-0102,Sanya Nair,employee0102@example.com,+1-555-1102,Marketing,Content Strategist,2024-11-30,Active,65000.0,Male,35,2.0,Bachelor of Arts,Remote,4,False,2.0,3.9,False
+WFI-0103,Vivaan Chatterjee,employee0103@example.com,+1-555-1103,Data & Analytics,Analytics Manager,2022-08-13,Terminated,108500.0,Male,34,8.8,PhD,Bengaluru,1,True,4.3,3.9,True
+WFI-0104,Ira Iyer,employee0104@example.com,+1-555-1104,Sales,Business Development Manager,2026-11-30,Active,71200.0,Female,25,0,Master of Science,Bengaluru,3,True,0,4.0,False
+WFI-0105,Reyansh Bose,employee0105@example.com,+1-555-1105,Engineering,QA Engineer,2022-03-20,Active,119400.0,Female,35,9.1,Master of Science,Toronto,3,False,4.7,2.9,False
+WFI-0106,Nisha Patel,employee0106@example.com,+1-555-1106,Finance,Financial Analyst,2020-02-12,Active,122400.0,Male,46,14.8,MBA,New York,4,True,6.8,3.2,False
+WFI-0107,Kiran Kapoor,employee0107@example.com,+1-555-1107,Product,Product Owner,2026-09-18,Active,110800.0,Male,33,7.2,Master of Science,London,3,False,0.2,4.0,False
+WFI-0108,Aarav Sharma,employee0108@example.com,+1-555-1108,Sales,Sales Executive,2022-02-11,Active,83800.0,Female,38,5.5,Bachelor of Arts,San Francisco,3,True,4.8,2.9,False
+WFI-0109,Diya Mehta,employee0109@example.com,+1-555-1109,Data & Analytics,Data Engineer,2026-09-18,Active,112700.0,Female,43,10.0,Bachelor of Science,Austin,4,True,0.2,3.0,False
+WFI-0110,Kabir Singh,employee0110@example.com,+1-555-1110,Product,Product Owner,2016-02-12,Active,142600.0,Female,41,10.8,PhD,New York,3,True,10.8,4.2,False
+WFI-0111,Ananya Rao,employee0111@example.com,+1-555-1111,Finance,Finance Manager,2024-02-12,Active,108600.0,Female,37,9.6,PhD,Bengaluru,2,True,2.8,2.9,False
+WFI-0112,Riya Desai,employee0112@example.com,+1-555-1112,Marketing,Marketing Manager,2026-02-11,Terminated,94000.0,Female,33,5.9,Bachelor of Technology,London,3,True,0.8,4.0,True
+WFI-0113,Arnav Verma,employee0113@example.com,+1-555-1113,Data & Analytics,Analytics Manager,2023-09-19,Active,87700.0,Female,32,3.2,MBA,Bengaluru,3,True,3.2,3.2,False
+WFI-0114,Sanya Nair,employee0114@example.com,+1-555-1114,Product,Product Manager,2026-11-30,Terminated,90600.0,Female,28,0,Bachelor of Arts,San Francisco,3,False,0,1.9,True
+WFI-0115,Vivaan Chatterjee,employee0115@example.com,+1-555-1115,Design,Design Lead,2025-08-13,Terminated,76700.0,Male,25,1.3,Bachelor of Science,New York,4,False,1.3,2.9,True
+WFI-0116,Ira Iyer,employee0116@example.com,+1-555-1116,Sales,Business Development Manager,2020-11-30,Active,94100.0,Female,37,7.9,Bachelor of Arts,Remote,3,True,6.0,5,False
+WFI-0117,Reyansh Bose,employee0117@example.com,+1-555-1117,Data & Analytics,Analytics Manager,2022-04-25,Active,93200.0,Male,31,5.7,Bachelor of Arts,Remote,4,False,4.6,1,False
+WFI-0118,Nisha Patel,employee0118@example.com,+1-555-1118,Marketing,Marketing Manager,2019-03-20,Active,103600.0,Female,34,8.6,MBA,London,4,False,7.7,2.8,False
+WFI-0119,Kiran Kapoor,employee0119@example.com,+1-555-1119,Sales,Account Manager,2023-10-25,Terminated,87200.0,Prefer not to say,35,5.0,Master of Science,London,2,True,3.1,4.1,True
+WFI-0120,Aarav Sharma,employee0120@example.com,+1-555-1120,Operations,Logistics Coordinator,2026-06-01,Active,72800.0,Male,33,0.5,Bachelor of Arts,San Francisco,3,False,0.5,2.8,False
+WFI-0121,Diya Mehta,employee0121@example.com,+1-555-1121,Design,Design Lead,2024-08-12,Terminated,97900.0,Prefer not to say,33,8.1,Bachelor of Science,Austin,3,False,2.3,2.9,True
+WFI-0122,Kabir Singh,employee0122@example.com,+1-555-1122,Data & Analytics,Data Engineer,2021-02-11,Active,102000.0,Female,37,8.2,MBA,Toronto,3,False,5.8,2.8,False
+WFI-0123,Ananya Rao,employee0123@example.com,+1-555-1123,Engineering,QA Engineer,2024-03-19,Active,113800.0,Female,33,9.2,PhD,Remote,3,False,2.7,2.8,False
+WFI-0124,Riya Desai,employee0124@example.com,+1-555-1124,Marketing,Marketing Manager,2026-09-18,Terminated,91800.0,Male,30,5.8,Bachelor of Technology,Toronto,3,False,0.2,3.2,True
+WFI-0125,Arnav Verma,employee0125@example.com,+1-555-1125,Finance,Payroll Specialist,2021-04-25,Active,123700.0,Male,38,13.9,Bachelor of Technology,New York,3,False,5.6,1.9,False
+WFI-0126,Sanya Nair,employee0126@example.com,+1-555-1126,Product,Product Manager,2019-06-01,Active,137600.0,Female,44,11.8,PhD,San Francisco,2,False,7.5,2.9,False
+WFI-0127,Vivaan Chatterjee,employee0127@example.com,+1-555-1127,Data & Analytics,Business Intelligence Analyst,2023-09-19,Active,107700.0,Male,32,6.6,Bachelor of Arts,Toronto,1,False,3.2,3.9,False
+WFI-0128,Ira Iyer,employee0128@example.com,+1-555-1128,Engineering,Engineering Manager,2024-03-19,Active,90200.0,Male,35,3.0,Bachelor of Technology,Bengaluru,3,True,2.7,4.1,False
+WFI-0129,Reyansh Bose,employee0129@example.com,+1-555-1129,Customer Success,Support Specialist,2024-04-25,Terminated,101400.0,Female,36,9.4,Master of Science,Remote,3,False,2.6,3.0,True
+WFI-0130,Nisha Patel,employee0130@example.com,+1-555-1130,Finance,Payroll Specialist,2026-09-18,Active,91100.0,Female,38,6.5,Master of Science,Bengaluru,4,False,0.2,5,False
+WFI-0131,Kiran Kapoor,employee0131@example.com,+1-555-1131,Product,Product Owner,2025-11-30,Active,92000.0,Female,25,1.0,MBA,Remote,3,False,1.0,4.1,False
+WFI-0132,Aarav Sharma,employee0132@example.com,+1-555-1132,Product,Business Analyst,2021-11-30,Active,112900.0,Female,33,6.7,PhD,London,3,False,5.0,3.0,False
+WFI-0133,Diya Mehta,employee0133@example.com,+1-555-1133,Product,Associate Product Manager,2026-09-18,Active,134900.0,Female,37,11.0,Bachelor of Arts,Austin,4,False,0.2,3.9,False
+WFI-0134,Kabir Singh,employee0134@example.com,+1-555-1134,Finance,Finance Manager,2026-09-18,Terminated,88500.0,Male,29,4.8,PhD,Bengaluru,4,False,0.2,3.2,True
+WFI-0135,Ananya Rao,employee0135@example.com,+1-555-1135,Human Resources,HR Manager,2019-09-19,Active,120000.0,Male,48,14.5,PhD,London,3,False,7.2,3.1,False
+WFI-0136,Riya Desai,employee0136@example.com,+1-555-1136,Operations,Logistics Coordinator,2026-11-30,Active,63700.0,Male,27,0,PhD,London,3,False,0,3.1,False
+WFI-0137,Arnav Verma,employee0137@example.com,+1-555-1137,Finance,Payroll Specialist,2022-11-30,Active,94300.0,Male,35,4.0,PhD,Bengaluru,3,True,4.0,4.2,False
+WFI-0138,Sanya Nair,employee0138@example.com,+1-555-1138,Operations,Operations Executive,2026-11-30,Terminated,61400.0,Female,29,0,Bachelor of Science,Bengaluru,2,False,0,4.0,True
+WFI-0139,Vivaan Chatterjee,employee0139@example.com,+1-555-1139,Marketing,Marketing Executive,2024-04-25,Terminated,81100.0,Male,32,7.6,MBA,Toronto,2,True,2.6,4.0,True
+WFI-0140,Ira Iyer,employee0140@example.com,+1-555-1140,Operations,Logistics Coordinator,2026-11-30,Active,63000.0,Male,27,0,PhD,Austin,1,True,0,5,False
+WFI-0141,Reyansh Bose,employee0141@example.com,+1-555-1141,Customer Success,Customer Success Manager,2021-08-13,Terminated,93000.0,Male,36,7.7,MBA,Austin,2,False,5.3,3.1,True
+WFI-0142,Nisha Patel,employee0142@example.com,+1-555-1142,Customer Success,Support Specialist,2019-09-19,Terminated,106000.0,Prefer not to say,39,8.2,Master of Science,London,3,False,7.2,2.9,True
+WFI-0143,Kiran Kapoor,employee0143@example.com,+1-555-1143,Design,Design Lead,2023-08-13,Active,89700.0,Female,34,3.3,Bachelor of Science,Toronto,4,False,3.3,4.0,False
+WFI-0144,Aarav Sharma,employee0144@example.com,+1-555-1144,Product,Business Analyst,2024-08-12,Active,125100.0,Male,37,7.9,Master of Science,New York,4,False,2.3,1.9,False
+WFI-0145,Diya Mehta,employee0145@example.com,+1-555-1145,Finance,Payroll Specialist,2026-11-30,Terminated,73900.0,Female,28,0,Bachelor of Technology,New York,4,True,0,3.9,True
+WFI-0146,Kabir Singh,employee0146@example.com,+1-555-1146,Human Resources,Talent Acquisition Specialist,2026-11-30,Active,64500.0,Male,33,0,Bachelor of Science,Remote,4,False,0,4.9,False
+WFI-0147,Ananya Rao,employee0147@example.com,+1-555-1147,Human Resources,HR Manager,2025-06-01,Terminated,98600.0,Female,30,6.3,MBA,London,3,True,1.5,1.1,True
+WFI-0148,Riya Desai,employee0148@example.com,+1-555-1148,Finance,Finance Manager,2023-02-12,Active,92300.0,Male,29,3.8,Bachelor of Technology,Remote,3,True,3.8,4.9,False
+WFI-0149,Arnav Verma,employee0149@example.com,+1-555-1149,Data & Analytics,Business Intelligence Analyst,2019-06-01,Active,109400.0,Female,34,7.5,MBA,London,4,False,7.5,4.1,False
+WFI-0150,Sanya Nair,employee0150@example.com,+1-555-1150,Finance,Accountant,2024-09-18,Active,108700.0,Male,41,9.2,Master of Science,Remote,2,False,2.2,2.2,False
+WFI-0151,Vivaan Chatterjee,employee0151@example.com,+1-555-1151,Sales,Account Manager,2026-11-30,Terminated,72400.0,Female,29,0,Bachelor of Science,Bengaluru,2,True,0,4.1,True
+WFI-0152,Ira Iyer,employee0152@example.com,+1-555-1152,Finance,Accountant,2025-03-20,Active,114200.0,Male,33,9.5,PhD,Bengaluru,1,False,1.7,2.1,False
+WFI-0153,Reyansh Bose,employee0153@example.com,+1-555-1153,Human Resources,HR Executive,2020-10-24,Active,107300.0,Female,40,8.5,Bachelor of Technology,Remote,4,False,6.1,4.0,False
+WFI-0154,Nisha Patel,employee0154@example.com,+1-555-1154,Engineering,DevOps Engineer,2022-06-01,Active,92900.0,Female,33,4.5,Bachelor of Technology,New York,2,True,4.5,2.9,False
+WFI-0155,Kiran Kapoor,employee0155@example.com,+1-555-1155,Marketing,Marketing Executive,2025-01-06,Terminated,67300.0,Male,28,1.9,MBA,Bengaluru,4,True,1.9,3.2,True
+WFI-0156,Aarav Sharma,employee0156@example.com,+1-555-1156,Operations,Operations Manager,2026-09-18,Active,70500.0,Female,35,2.2,Bachelor of Science,Toronto,4,True,0.2,5,False
+WFI-0157,Diya Mehta,employee0157@example.com,+1-555-1157,Design,UI Designer,2023-04-26,Terminated,112300.0,Female,35,11.3,MBA,Bengaluru,3,False,3.6,5,True
+WFI-0158,Kabir Singh,employee0158@example.com,+1-555-1158,Human Resources,HR Manager,2026-09-18,Active,127500.0,Male,44,15.0,Bachelor of Science,London,3,False,0.2,3.8,False
+WFI-0159,Ananya Rao,employee0159@example.com,+1-555-1159,Design,UX Designer,2026-11-30,Terminated,70200.0,Male,29,0,Bachelor of Technology,London,2,False,0,3.0,True
+WFI-0160,Riya Desai,employee0160@example.com,+1-555-1160,Marketing,SEO Specialist,2023-04-26,On Leave,83700.0,Male,33,3.6,Master of Science,Bengaluru,4,False,3.6,4.1,False
+WFI-0161,Arnav Verma,employee0161@example.com,+1-555-1161,Product,Product Manager,2020-02-12,Active,122800.0,Female,42,10.4,Bachelor of Science,San Francisco,2,True,6.8,3.1,False
+WFI-0162,Sanya Nair,employee0162@example.com,+1-555-1162,Product,Associate Product Manager,2025-11-30,Terminated,103300.0,Female,32,3.9,MBA,London,3,False,1.0,5,True
+WFI-0163,Vivaan Chatterjee,employee0163@example.com,+1-555-1163,Product,Product Owner,2026-09-18,Active,142800.0,Female,45,14.8,Bachelor of Technology,New York,3,False,0.2,3.0,False
+WFI-0164,Ira Iyer,employee0164@example.com,+1-555-1164,Product,Product Owner,2020-08-12,Active,151200.0,Non-binary,42,14.2,Bachelor of Arts,Austin,3,False,6.3,4.0,False
+WFI-0165,Reyansh Bose,employee0165@example.com,+1-555-1165,Operations,Process Analyst,2021-08-13,Active,90600.0,Male,39,9.7,PhD,Toronto,2,False,5.3,4.0,False
+WFI-0166,Nisha Patel,employee0166@example.com,+1-555-1166,Operations,Operations Manager,2026-11-30,Terminated,66200.0,Male,25,0,Bachelor of Arts,New York,1,True,0,2.1,True
+WFI-0167,Kiran Kapoor,employee0167@example.com,+1-555-1167,Operations,Process Analyst,2026-11-30,Terminated,54700.0,Female,27,0,Bachelor of Science,London,2,False,0,3.2,True
+WFI-0168,Aarav Sharma,employee0168@example.com,+1-555-1168,Design,UI Designer,2023-02-12,Terminated,95900.0,Female,33,5.2,MBA,Bengaluru,2,False,3.8,4.2,True
+WFI-0169,Diya Mehta,employee0169@example.com,+1-555-1169,Product,Product Owner,2022-08-13,Active,112700.0,Female,38,5.2,Bachelor of Arts,San Francisco,3,False,4.3,3.2,False
+WFI-0170,Kabir Singh,employee0170@example.com,+1-555-1170,Product,Associate Product Manager,2023-06-01,Active,115600.0,Male,36,6.7,Master of Science,Austin,3,False,3.5,3.9,False
+WFI-0171,Ananya Rao,employee0171@example.com,+1-555-1171,Finance,Accountant,2016-01-06,Active,111800.0,Female,42,15.1,Bachelor of Science,Remote,2,False,10.9,5,False
+WFI-0172,Riya Desai,employee0172@example.com,+1-555-1172,Product,Associate Product Manager,2021-08-13,On Leave,116800.0,Female,40,7.5,Bachelor of Technology,London,3,False,5.3,4.1,False
+WFI-0173,Arnav Verma,employee0173@example.com,+1-555-1173,Customer Success,Customer Success Manager,2020-03-19,Active,113800.0,Male,48,15.9,PhD,Bengaluru,3,True,6.7,2.9,False
+WFI-0174,Sanya Nair,employee0174@example.com,+1-555-1174,Finance,Payroll Specialist,2022-06-01,Active,80400.0,Female,33,4.5,Master of Science,Toronto,3,True,4.5,4.9,False
+WFI-0175,Vivaan Chatterjee,employee0175@example.com,+1-555-1175,Marketing,SEO Specialist,2025-06-01,Active,102400.0,Female,35,10.2,Master of Science,London,2,False,1.5,3.0,False
+WFI-0176,Ira Iyer,employee0176@example.com,+1-555-1176,Sales,Account Manager,2023-03-20,Active,91700.0,Female,33,8.1,Bachelor of Science,New York,4,False,3.7,3.0,False
+WFI-0177,Reyansh Bose,employee0177@example.com,+1-555-1177,Design,UI Designer,2025-09-18,Active,77400.0,Female,33,5.0,Bachelor of Technology,Bengaluru,3,False,1.2,4.1,False
+WFI-0178,Nisha Patel,employee0178@example.com,+1-555-1178,Engineering,Software Engineer,2020-05-31,Active,110300.0,Female,34,6.5,PhD,Bengaluru,3,True,6.5,3.9,False
+WFI-0179,Kiran Kapoor,employee0179@example.com,+1-555-1179,Design,UI Designer,2018-04-25,Active,104400.0,Female,35,8.6,Bachelor of Arts,San Francisco,3,False,8.6,3.0,False
+WFI-0180,Aarav Sharma,employee0180@example.com,+1-555-1180,Customer Success,Support Specialist,2017-07-07,Active,114600.0,Female,41,15.5,MBA,Austin,4,False,9.4,5,False
+WFI-0181,Diya Mehta,employee0181@example.com,+1-555-1181,Operations,Process Analyst,2018-02-11,Active,131300.0,Female,44,15.1,Bachelor of Arts,Toronto,4,False,8.8,4.1,False
+WFI-0182,Kabir Singh,employee0182@example.com,+1-555-1182,Finance,Accountant,2020-08-12,Active,147400.0,Female,42,14.9,Bachelor of Technology,New York,1,True,6.3,2.0,False
+WFI-0183,Ananya Rao,employee0183@example.com,+1-555-1183,Finance,Payroll Specialist,2022-07-07,Active,87200.0,Female,32,4.4,Master of Science,London,2,True,4.4,3.8,False
+WFI-0184,Riya Desai,employee0184@example.com,+1-555-1184,Customer Success,Customer Success Lead,2025-03-20,Terminated,119600.0,Male,45,15.1,Master of Science,San Francisco,3,True,1.7,4.0,True
+WFI-0185,Arnav Verma,employee0185@example.com,+1-555-1185,Data & Analytics,Data Engineer,2023-03-20,Active,93300.0,Female,38,8.0,Master of Science,Toronto,1,False,3.7,2.9,False
+WFI-0186,Sanya Nair,employee0186@example.com,+1-555-1186,Engineering,Engineering Manager,2026-09-18,Active,102100.0,Female,39,5.4,Bachelor of Technology,New York,2,False,0.2,2.0,False
+WFI-0187,Vivaan Chatterjee,employee0187@example.com,+1-555-1187,Sales,Sales Manager,2023-04-26,Active,69200.0,Female,27,3.6,Bachelor of Science,Bengaluru,3,True,3.6,2.9,False
+WFI-0188,Ira Iyer,employee0188@example.com,+1-555-1188,Finance,Payroll Specialist,2018-11-30,Active,114500.0,Male,41,10.6,Bachelor of Technology,Austin,1,False,8.0,2.9,False
+WFI-0189,Reyansh Bose,employee0189@example.com,+1-555-1189,Product,Business Analyst,2026-03-20,Terminated,101700.0,Male,37,4.5,Bachelor of Arts,Toronto,3,False,0.7,2.0,True
+WFI-0190,Nisha Patel,employee0190@example.com,+1-555-1190,Data & Analytics,Data Engineer,2026-11-30,Terminated,84600.0,Male,26,0,PhD,San Francisco,3,False,0,2.0,True
+WFI-0191,Kiran Kapoor,employee0191@example.com,+1-555-1191,Human Resources,HR Manager,2023-08-13,Active,93800.0,Female,36,6.4,Master of Science,Remote,3,False,3.3,5,False
+WFI-0192,Aarav Sharma,employee0192@example.com,+1-555-1192,Human Resources,HR Manager,2026-06-01,Terminated,119800.0,Female,43,12.9,PhD,New York,3,True,0.5,4.0,True
+WFI-0193,Diya Mehta,employee0193@example.com,+1-555-1193,Operations,Logistics Coordinator,2023-01-06,Active,95300.0,Non-binary,41,8.8,Master of Science,London,3,False,3.9,3.8,False
+WFI-0194,Kabir Singh,employee0194@example.com,+1-555-1194,Marketing,Content Strategist,2023-06-01,Terminated,72800.0,Female,37,3.5,PhD,San Francisco,3,True,3.5,3.9,True
+WFI-0195,Ananya Rao,employee0195@example.com,+1-555-1195,Customer Success,Customer Success Manager,2022-10-25,Active,71500.0,Male,37,4.1,Bachelor of Technology,Remote,3,False,4.1,1.9,False
+WFI-0196,Riya Desai,employee0196@example.com,+1-555-1196,Finance,Payroll Specialist,2025-11-30,Terminated,92300.0,Non-binary,26,2.2,Master of Science,Austin,2,False,1.0,2.9,True
+WFI-0197,Arnav Verma,employee0197@example.com,+1-555-1197,Operations,Process Analyst,2022-01-06,Active,96300.0,Non-binary,32,7.6,PhD,Bengaluru,1,False,4.9,3.8,False
+WFI-0198,Sanya Nair,employee0198@example.com,+1-555-1198,Engineering,Senior Software Engineer,2020-01-06,Active,107400.0,Male,36,6.9,PhD,Toronto,2,True,6.9,3.9,False
+WFI-0199,Vivaan Chatterjee,employee0199@example.com,+1-555-1199,Sales,Sales Manager,2026-09-18,Active,110900.0,Non-binary,38,11.3,Bachelor of Science,San Francisco,4,True,0.2,4.0,False
+WFI-0200,Ira Iyer,employee0200@example.com,+1-555-1200,Operations,Process Analyst,2026-09-18,Active,79500.0,Male,33,5.6,Bachelor of Arts,Remote,3,True,0.2,3.2,False
+WFI-0201,Reyansh Bose,employee0201@example.com,+1-555-1201,Marketing,SEO Specialist,2024-05-31,Active,82000.0,Male,28,2.5,Bachelor of Arts,San Francisco,3,True,2.5,3.2,False
+WFI-0202,Nisha Patel,employee0202@example.com,+1-555-1202,Design,UX Designer,2025-10-25,Terminated,99100.0,Male,37,11.0,Master of Science,Toronto,3,False,1.1,4.8,True
+WFI-0203,Kiran Kapoor,employee0203@example.com,+1-555-1203,Design,UI Designer,2026-09-18,Active,155200.0,Male,43,19.1,PhD,Remote,1,False,0.2,5,False
+WFI-0204,Aarav Sharma,employee0204@example.com,+1-555-1204,Data & Analytics,Data Engineer,2025-09-18,Active,99700.0,Male,39,5.3,Master of Science,Austin,4,True,1.2,2.9,False
+WFI-0205,Diya Mehta,employee0205@example.com,+1-555-1205,Design,UX Designer,2019-01-06,Active,104500.0,Male,35,7.9,MBA,Toronto,3,False,7.9,4.2,False
+WFI-0206,Kabir Singh,employee0206@example.com,+1-555-1206,Product,Product Owner,2025-02-11,Active,97500.0,Female,28,1.8,Master of Science,New York,3,True,1.8,4.0,False
+WFI-0207,Ananya Rao,employee0207@example.com,+1-555-1207,Operations,Process Analyst,2025-01-06,Terminated,70300.0,Female,32,3.9,MBA,Austin,4,False,1.9,4.0,True
+WFI-0208,Riya Desai,employee0208@example.com,+1-555-1208,Marketing,Marketing Executive,2023-08-13,Terminated,76700.0,Female,38,5.1,PhD,San Francisco,2,False,3.3,3.8,True
+WFI-0209,Arnav Verma,employee0209@example.com,+1-555-1209,Data & Analytics,Business Intelligence Analyst,2022-01-06,On Leave,115200.0,Female,45,12.2,MBA,New York,2,False,4.9,3.9,False
+WFI-0210,Sanya Nair,employee0210@example.com,+1-555-1210,Data & Analytics,Analytics Manager,2021-01-06,Terminated,96100.0,Female,37,5.9,Bachelor of Technology,San Francisco,4,False,5.9,4.1,True
+WFI-0211,Vivaan Chatterjee,employee0211@example.com,+1-555-1211,Finance,Finance Manager,2022-04-25,Terminated,91800.0,Female,29,4.6,Bachelor of Science,Austin,2,False,4.6,3.0,True
+WFI-0212,Ira Iyer,employee0212@example.com,+1-555-1212,Engineering,Engineering Manager,2025-01-06,Active,94200.0,Male,31,1.9,Bachelor of Arts,Austin,2,True,1.9,4.0,False
+WFI-0213,Reyansh Bose,employee0213@example.com,+1-555-1213,Marketing,SEO Specialist,2023-09-19,Active,89700.0,Non-binary,38,6.5,Master of Science,Remote,3,False,3.2,4.2,False
+WFI-0214,Nisha Patel,employee0214@example.com,+1-555-1214,Human Resources,HR Executive,2018-10-25,Active,91300.0,Male,34,8.1,MBA,London,3,False,8.1,2.1,False
+WFI-0215,Kiran Kapoor,employee0215@example.com,+1-555-1215,Customer Success,Support Specialist,2024-11-30,Terminated,99300.0,Male,37,12.7,Bachelor of Science,Remote,2,True,2.0,3.0,True
+WFI-0216,Aarav Sharma,employee0216@example.com,+1-555-1216,Human Resources,Talent Acquisition Specialist,2021-01-06,On Leave,84400.0,Male,36,5.9,PhD,New York,3,False,5.9,2.2,False
+WFI-0217,Diya Mehta,employee0217@example.com,+1-555-1217,Design,Product Designer,2026-09-18,Active,98500.0,Male,34,7.1,MBA,Remote,4,False,0.2,4.0,False
+WFI-0218,Kabir Singh,employee0218@example.com,+1-555-1218,Customer Success,Customer Success Manager,2021-02-11,Active,95300.0,Male,30,6.3,Bachelor of Science,Remote,3,True,5.8,2.9,False
+WFI-0219,Ananya Rao,employee0219@example.com,+1-555-1219,Customer Success,Customer Success Lead,2026-09-18,Terminated,66000.0,Male,30,0.6,Master of Science,London,2,False,0.2,3.1,True
+WFI-0220,Riya Desai,employee0220@example.com,+1-555-1220,Marketing,Marketing Executive,2026-11-30,Terminated,74600.0,Male,30,0,Bachelor of Technology,San Francisco,3,False,0,3.1,True
+WFI-0221,Arnav Verma,employee0221@example.com,+1-555-1221,Product,Associate Product Manager,2026-09-18,Active,133000.0,Male,40,10.7,Bachelor of Technology,London,4,False,0.2,4.1,False
+WFI-0222,Sanya Nair,employee0222@example.com,+1-555-1222,Data & Analytics,Data Engineer,2022-07-07,Terminated,149900.0,Male,42,16.6,Master of Science,Remote,1,True,4.4,2.8,True
+WFI-0223,Vivaan Chatterjee,employee0223@example.com,+1-555-1223,Design,Product Designer,2022-02-11,Terminated,89700.0,Male,29,4.9,PhD,Toronto,3,True,4.8,2.8,True
+WFI-0224,Ira Iyer,employee0224@example.com,+1-555-1224,Marketing,Marketing Manager,2024-03-19,Active,67900.0,Male,28,2.7,Bachelor of Technology,Toronto,3,False,2.7,3.0,False
+WFI-0225,Reyansh Bose,employee0225@example.com,+1-555-1225,Finance,Finance Manager,2020-10-24,Active,91000.0,Male,34,6.1,Bachelor of Science,San Francisco,4,False,6.1,5,False
+WFI-0226,Nisha Patel,employee0226@example.com,+1-555-1226,Marketing,Marketing Manager,2024-08-12,Terminated,99600.0,Prefer not to say,33,9.4,PhD,London,2,False,2.3,2.2,True
+WFI-0227,Kiran Kapoor,employee0227@example.com,+1-555-1227,Product,Product Owner,2023-10-25,Active,103100.0,Female,34,3.8,PhD,Austin,4,False,3.1,3.9,False
+WFI-0228,Aarav Sharma,employee0228@example.com,+1-555-1228,Design,UX Designer,2024-03-19,Terminated,87600.0,Male,36,2.7,MBA,Toronto,2,False,2.7,3.1,True
+WFI-0229,Diya Mehta,employee0229@example.com,+1-555-1229,Sales,Sales Executive,2020-07-07,Active,87400.0,Male,36,6.4,Bachelor of Arts,London,4,True,6.4,1,False
+WFI-0230,Kabir Singh,employee0230@example.com,+1-555-1230,Finance,Finance Manager,2020-03-19,Active,91600.0,Male,33,6.7,Bachelor of Science,New York,4,True,6.7,3.2,False
+WFI-0231,Ananya Rao,employee0231@example.com,+1-555-1231,Operations,Logistics Coordinator,2022-10-25,Active,75000.0,Prefer not to say,30,4.1,Bachelor of Technology,Remote,3,True,4.1,4.0,False
+WFI-0232,Riya Desai,employee0232@example.com,+1-555-1232,Marketing,SEO Specialist,2021-08-13,Terminated,94700.0,Male,37,10.9,Master of Science,Remote,3,False,5.3,2.0,True
+WFI-0233,Arnav Verma,employee0233@example.com,+1-555-1233,Product,Product Manager,2025-01-06,Terminated,137800.0,Female,38,13.9,Master of Science,Toronto,1,True,1.9,1.8,True
+WFI-0234,Sanya Nair,employee0234@example.com,+1-555-1234,Finance,Payroll Specialist,2022-01-06,Active,104800.0,Female,34,7.9,MBA,London,4,False,4.9,3.9,False
+WFI-0235,Vivaan Chatterjee,employee0235@example.com,+1-555-1235,Sales,Business Development Manager,2022-09-18,Terminated,97500.0,Female,39,7.2,Bachelor of Science,San Francisco,1,True,4.2,4.1,True
+WFI-0236,Ira Iyer,employee0236@example.com,+1-555-1236,Finance,Financial Analyst,2019-08-13,Terminated,138900.0,Male,49,15.8,PhD,Bengaluru,2,False,7.3,3.9,True
+WFI-0237,Reyansh Bose,employee0237@example.com,+1-555-1237,Customer Success,Support Specialist,2024-03-19,Terminated,108900.0,Female,37,10.5,Bachelor of Technology,Bengaluru,1,False,2.7,4.1,True
+WFI-0238,Nisha Patel,employee0238@example.com,+1-555-1238,Operations,Operations Manager,2020-07-07,Terminated,87700.0,Male,36,9.6,Master of Science,London,2,True,6.4,4.1,True
+WFI-0239,Kiran Kapoor,employee0239@example.com,+1-555-1239,Customer Success,Customer Success Lead,2021-04-25,Active,95100.0,Female,34,8.5,MBA,London,3,True,5.6,3.2,False
+WFI-0240,Aarav Sharma,employee0240@example.com,+1-555-1240,Marketing,Content Strategist,2020-10-24,Active,79300.0,Prefer not to say,34,7.3,Master of Science,Bengaluru,1,False,6.1,4.1,False
+WFI-0241,Diya Mehta,employee0241@example.com,+1-555-1241,Design,UI Designer,2023-06-01,Active,106900.0,Male,33,8.6,Bachelor of Technology,Austin,4,False,3.5,4.1,False
+WFI-0242,Kabir Singh,employee0242@example.com,+1-555-1242,Customer Success,Support Specialist,2023-10-25,Active,81600.0,Female,30,3.1,Bachelor of Science,Bengaluru,4,False,3.1,4.1,False
+WFI-0243,Ananya Rao,employee0243@example.com,+1-555-1243,Marketing,Marketing Executive,2026-11-30,Active,74400.0,Male,25,0,Master of Science,Bengaluru,4,False,0,2.8,False
+WFI-0244,Riya Desai,employee0244@example.com,+1-555-1244,Design,UX Designer,2023-01-06,Active,107500.0,Female,40,7.6,Bachelor of Arts,Remote,4,False,3.9,4.2,False
+WFI-0245,Arnav Verma,employee0245@example.com,+1-555-1245,Design,UX Designer,2020-05-31,Active,106300.0,Female,38,8.8,PhD,London,3,True,6.5,5,False
+WFI-0246,Sanya Nair,employee0246@example.com,+1-555-1246,Design,Product Designer,2023-03-20,Active,99400.0,Male,35,9.4,Master of Science,San Francisco,1,False,3.7,3.1,False
+WFI-0247,Vivaan Chatterjee,employee0247@example.com,+1-555-1247,Marketing,Marketing Executive,2023-02-12,Terminated,85000.0,Male,37,3.8,PhD,Bengaluru,1,False,3.8,1.1,True
+WFI-0248,Ira Iyer,employee0248@example.com,+1-555-1248,Product,Product Manager,2026-07-07,Active,91300.0,Male,30,0.4,Bachelor of Science,New York,4,False,0.4,2.9,False
+WFI-0249,Reyansh Bose,employee0249@example.com,+1-555-1249,Operations,Process Analyst,2026-09-18,Terminated,114000.0,Female,43,15.4,Bachelor of Science,Remote,4,True,0.2,3.9,True
+WFI-0250,Nisha Patel,employee0250@example.com,+1-555-1250,Finance,Financial Analyst,2024-08-12,Active,102500.0,Non-binary,35,9.4,Bachelor of Science,Remote,3,False,2.3,3.2,False
+WFI-0251,Kiran Kapoor,employee0251@example.com,+1-555-1251,Customer Success,Customer Success Lead,2025-01-06,On Leave,83800.0,Female,33,7.1,PhD,San Francisco,4,False,1.9,1,False
+WFI-0252,Aarav Sharma,employee0252@example.com,+1-555-1252,Data & Analytics,Analytics Manager,2023-03-20,Terminated,88800.0,Male,31,4.8,Bachelor of Arts,Toronto,2,True,3.7,1.1,True
+WFI-0253,Diya Mehta,employee0253@example.com,+1-555-1253,Operations,Process Analyst,2023-09-19,Terminated,66400.0,Female,37,4.4,Bachelor of Arts,London,4,False,3.2,4.1,True
+WFI-0254,Kabir Singh,employee0254@example.com,+1-555-1254,Human Resources,Talent Acquisition Specialist,2025-04-25,Terminated,110400.0,Male,44,12.0,MBA,San Francisco,1,False,1.6,2.9,True
+WFI-0255,Ananya Rao,employee0255@example.com,+1-555-1255,Engineering,Senior Software Engineer,2026-11-30,Active,76600.0,Female,26,0,MBA,Toronto,3,False,0,1.9,False
+WFI-0256,Riya Desai,employee0256@example.com,+1-555-1256,Design,Product Designer,2026-11-30,Terminated,77600.0,Male,25,0,Bachelor of Science,San Francisco,2,False,0,4.1,True
+WFI-0257,Arnav Verma,employee0257@example.com,+1-555-1257,Operations,Operations Manager,2023-07-08,Active,108100.0,Female,44,15.1,Bachelor of Science,Toronto,3,False,3.4,3.1,False
+WFI-0258,Sanya Nair,employee0258@example.com,+1-555-1258,Marketing,Marketing Executive,2025-08-13,Terminated,71200.0,Male,28,2.8,Master of Science,London,1,False,1.3,3.2,True
+WFI-0259,Vivaan Chatterjee,employee0259@example.com,+1-555-1259,Marketing,Marketing Executive,2023-10-25,Active,85300.0,Female,31,3.1,Master of Science,New York,1,True,3.1,3.1,False
+WFI-0260,Ira Iyer,employee0260@example.com,+1-555-1260,Operations,Operations Manager,2021-07-07,Active,87600.0,Male,37,8.9,MBA,London,1,False,5.4,3.8,False
+WFI-0261,Reyansh Bose,employee0261@example.com,+1-555-1261,Data & Analytics,Data Analyst,2025-01-06,Terminated,100500.0,Male,37,7.9,Bachelor of Science,Austin,3,False,1.9,3.1,True
+WFI-0262,Nisha Patel,employee0262@example.com,+1-555-1262,Operations,Operations Executive,2026-08-13,Terminated,92700.0,Female,36,7.1,PhD,Austin,3,False,0.3,3.2,True
+WFI-0263,Kiran Kapoor,employee0263@example.com,+1-555-1263,Operations,Process Analyst,2025-09-18,Terminated,78500.0,Female,35,2.4,Bachelor of Science,London,3,True,1.2,3.1,True
+WFI-0264,Aarav Sharma,employee0264@example.com,+1-555-1264,Finance,Financial Analyst,2024-01-06,Active,89800.0,Non-binary,30,2.9,Master of Science,New York,3,False,2.9,3.1,False
+WFI-0265,Diya Mehta,employee0265@example.com,+1-555-1265,Finance,Financial Analyst,2026-07-07,Active,71700.0,Male,31,0.4,MBA,Remote,3,False,0.4,4.0,False
+WFI-0266,Kabir Singh,employee0266@example.com,+1-555-1266,Finance,Financial Analyst,2026-02-11,Active,82300.0,Male,29,3.6,Master of Science,London,4,True,0.8,3.0,False
+WFI-0267,Ananya Rao,employee0267@example.com,+1-555-1267,Sales,Sales Manager,2021-02-11,Active,96200.0,Male,39,7.0,MBA,Bengaluru,4,True,5.8,3.0,False
+WFI-0268,Riya Desai,employee0268@example.com,+1-555-1268,Finance,Payroll Specialist,2025-01-06,Active,102000.0,Male,37,9.4,Bachelor of Technology,New York,3,False,1.9,3.9,False
+WFI-0269,Arnav Verma,employee0269@example.com,+1-555-1269,Design,Product Designer,2026-09-18,Active,110300.0,Female,41,8.9,MBA,London,3,False,0.2,3.0,False
+WFI-0270,Sanya Nair,employee0270@example.com,+1-555-1270,Engineering,Software Engineer,2021-03-20,Active,121700.0,Male,39,10.1,Bachelor of Arts,San Francisco,3,False,5.7,1.8,False
+WFI-0271,Vivaan Chatterjee,employee0271@example.com,+1-555-1271,Product,Business Analyst,2019-09-19,Active,115200.0,Female,33,7.2,Bachelor of Science,Austin,3,False,7.2,4.1,False
+WFI-0272,Ira Iyer,employee0272@example.com,+1-555-1272,Sales,Account Manager,2025-02-11,Terminated,91400.0,Male,33,8.5,Bachelor of Arts,Toronto,2,True,1.8,3.9,True
+WFI-0273,Reyansh Bose,employee0273@example.com,+1-555-1273,Operations,Operations Manager,2022-07-07,Active,100800.0,Female,38,9.9,Bachelor of Technology,San Francisco,3,False,4.4,4.1,False
+WFI-0274,Nisha Patel,employee0274@example.com,+1-555-1274,Product,Associate Product Manager,2023-03-20,Active,126100.0,Male,34,8.1,MBA,Bengaluru,3,False,3.7,3.2,False
+WFI-0275,Kiran Kapoor,employee0275@example.com,+1-555-1275,Customer Success,Customer Success Manager,2023-02-12,Terminated,66500.0,Male,35,3.8,PhD,London,1,False,3.8,4.0,True
+WFI-0276,Aarav Sharma,employee0276@example.com,+1-555-1276,Human Resources,HR Executive,2023-07-08,Active,90600.0,Non-binary,41,8.2,MBA,Bengaluru,3,True,3.4,2.9,False
+WFI-0277,Diya Mehta,employee0277@example.com,+1-555-1277,Marketing,Marketing Manager,2021-11-30,Active,90800.0,Male,36,6.8,Bachelor of Arts,Austin,1,False,5.0,3.0,False
+WFI-0278,Kabir Singh,employee0278@example.com,+1-555-1278,Operations,Process Analyst,2020-08-12,Terminated,97400.0,Female,32,6.3,Bachelor of Science,Bengaluru,2,False,6.3,3.1,True
+WFI-0279,Ananya Rao,employee0279@example.com,+1-555-1279,Operations,Process Analyst,2021-07-07,Active,98000.0,Female,46,12.7,Master of Science,Bengaluru,2,False,5.4,2.9,False
+WFI-0280,Riya Desai,employee0280@example.com,+1-555-1280,Customer Success,Customer Success Manager,2026-11-30,Terminated,67000.0,Female,24,0,PhD,London,1,False,0,3.2,True
+WFI-0281,Arnav Verma,employee0281@example.com,+1-555-1281,Sales,Sales Executive,2023-04-26,Terminated,93700.0,Male,32,8.7,Master of Science,Toronto,2,False,3.6,3.0,True
+WFI-0282,Sanya Nair,employee0282@example.com,+1-555-1282,Design,UX Designer,2020-03-19,Terminated,114200.0,Female,39,11.0,MBA,Austin,1,True,6.7,2.8,True
+WFI-0283,Vivaan Chatterjee,employee0283@example.com,+1-555-1283,Finance,Accountant,2026-09-18,Active,104300.0,Female,38,8.4,PhD,New York,3,False,0.2,1.9,False
+WFI-0284,Ira Iyer,employee0284@example.com,+1-555-1284,Product,Business Analyst,2021-08-13,On Leave,117500.0,Prefer not to say,37,5.3,Master of Science,San Francisco,3,False,5.3,3.9,False
+WFI-0285,Reyansh Bose,employee0285@example.com,+1-555-1285,Design,UI Designer,2025-01-06,Terminated,100800.0,Female,39,10.4,Master of Science,Bengaluru,3,True,1.9,2.8,True
+WFI-0286,Nisha Patel,employee0286@example.com,+1-555-1286,Product,Product Manager,2021-10-25,Terminated,124900.0,Female,35,7.8,Bachelor of Science,New York,1,False,5.1,3.9,True
+WFI-0287,Kiran Kapoor,employee0287@example.com,+1-555-1287,Customer Success,Customer Success Manager,2026-08-13,On Leave,72200.0,Female,30,4.9,Bachelor of Technology,New York,1,False,0.3,3.8,False
+WFI-0288,Aarav Sharma,employee0288@example.com,+1-555-1288,Customer Success,Support Specialist,2024-03-19,Active,81800.0,Male,31,2.7,PhD,San Francisco,3,False,2.7,2.1,False
+WFI-0289,Diya Mehta,employee0289@example.com,+1-555-1289,Customer Success,Customer Success Lead,2022-11-30,Terminated,116700.0,Female,44,12.7,MBA,Austin,3,False,4.0,3.2,True
+WFI-0290,Kabir Singh,employee0290@example.com,+1-555-1290,Design,Design Lead,2023-06-01,Active,94600.0,Female,35,5.5,PhD,Toronto,3,False,3.5,2.9,False
+WFI-0291,Ananya Rao,employee0291@example.com,+1-555-1291,Finance,Accountant,2024-03-19,Terminated,118000.0,Male,35,10.9,Bachelor of Science,New York,2,True,2.7,4.8,True
+WFI-0292,Riya Desai,employee0292@example.com,+1-555-1292,Operations,Operations Executive,2026-09-18,Active,96800.0,Male,40,12.5,Bachelor of Technology,London,2,False,0.2,5,False
+WFI-0293,Arnav Verma,employee0293@example.com,+1-555-1293,Product,Product Owner,2018-10-25,On Leave,128700.0,Male,40,11.5,Bachelor of Arts,London,3,False,8.1,3.1,False
+WFI-0294,Sanya Nair,employee0294@example.com,+1-555-1294,Design,Product Designer,2025-04-25,Active,99300.0,Female,41,9.0,MBA,Austin,2,False,1.6,4.8,False
+WFI-0295,Vivaan Chatterjee,employee0295@example.com,+1-555-1295,Product,Product Manager,2026-09-18,Active,111900.0,Female,34,5.5,Bachelor of Science,London,3,False,0.2,1.9,False
+WFI-0296,Ira Iyer,employee0296@example.com,+1-555-1296,Design,Design Lead,2024-07-07,Active,81900.0,Male,35,4.2,Bachelor of Technology,London,3,False,2.4,3.9,False
+WFI-0297,Reyansh Bose,employee0297@example.com,+1-555-1297,Data & Analytics,Data Engineer,2022-08-13,Active,117200.0,Male,44,10.6,Bachelor of Science,San Francisco,2,False,4.3,4.1,False
+WFI-0298,Nisha Patel,employee0298@example.com,+1-555-1298,Human Resources,People Operations Lead,2026-01-06,Active,90400.0,Female,32,5.1,MBA,London,3,False,0.9,1.9,False
+WFI-0299,Kiran Kapoor,employee0299@example.com,+1-555-1299,Human Resources,HR Manager,2022-06-01,Active,91500.0,Male,34,4.5,MBA,Bengaluru,4,False,4.5,2.2,False
+WFI-0300,Aarav Sharma,employee0300@example.com,+1-555-1300,Customer Success,Customer Success Manager,2024-04-25,Terminated,76100.0,Male,32,6.0,Bachelor of Technology,New York,1,True,2.6,1.9,True
+WFI-0301,Diya Mehta,employee0301@example.com,+1-555-1301,Marketing,Marketing Executive,2023-03-20,Active,79100.0,Male,30,3.7,Bachelor of Technology,London,3,False,3.7,3.9,False
+WFI-0302,Kabir Singh,employee0302@example.com,+1-555-1302,Sales,Account Manager,2020-11-30,Active,86600.0,Female,36,6.7,PhD,Bengaluru,3,False,6.0,4.1,False
+WFI-0303,Ananya Rao,employee0303@example.com,+1-555-1303,Design,UI Designer,2026-11-30,Active,72700.0,Male,26,0,MBA,Toronto,3,False,0,4.0,False
+WFI-0304,Riya Desai,employee0304@example.com,+1-555-1304,Finance,Finance Manager,2020-10-24,Terminated,120300.0,Female,44,14.3,Bachelor of Arts,Remote,4,True,6.1,2.9,True
+WFI-0305,Arnav Verma,employee0305@example.com,+1-555-1305,Engineering,Software Engineer,2021-09-18,Active,118000.0,Male,38,8.7,Master of Science,Austin,3,True,5.2,4.0,False
+WFI-0306,Sanya Nair,employee0306@example.com,+1-555-1306,Operations,Operations Executive,2023-12-01,Active,97700.0,Female,33,8.8,MBA,London,3,False,3.0,3.2,False
+WFI-0307,Vivaan Chatterjee,employee0307@example.com,+1-555-1307,Customer Success,Support Specialist,2025-03-20,Active,94900.0,Female,32,8.0,Bachelor of Science,San Francisco,2,False,1.7,3.0,False
+WFI-0308,Ira Iyer,employee0308@example.com,+1-555-1308,Product,Business Analyst,2026-09-18,Active,124700.0,Female,43,12.5,Bachelor of Science,Austin,1,False,0.2,4.0,False
+WFI-0309,Reyansh Bose,employee0309@example.com,+1-555-1309,Product,Associate Product Manager,2019-10-25,Active,139200.0,Female,41,10.7,Bachelor of Technology,San Francisco,3,False,7.1,3.9,False
+WFI-0310,Nisha Patel,employee0310@example.com,+1-555-1310,Marketing,Marketing Executive,2026-01-06,Active,76700.0,Female,40,7.1,Bachelor of Arts,Austin,4,True,0.9,4.0,False
+WFI-0311,Kiran Kapoor,employee0311@example.com,+1-555-1311,Finance,Financial Analyst,2019-06-01,Active,114900.0,Male,35,10.0,Bachelor of Science,San Francisco,4,False,7.5,1.9,False
+WFI-0312,Aarav Sharma,employee0312@example.com,+1-555-1312,Finance,Finance Manager,2026-11-30,Terminated,83600.0,Male,30,0,Bachelor of Science,Austin,3,True,0,4.9,True
+WFI-0313,Diya Mehta,employee0313@example.com,+1-555-1313,Sales,Account Manager,2023-04-26,Active,71800.0,Female,35,3.6,Master of Science,Remote,3,True,3.6,2.8,False
+WFI-0314,Kabir Singh,employee0314@example.com,+1-555-1314,Operations,Operations Executive,2026-09-18,Terminated,78200.0,Female,32,5.0,PhD,New York,4,False,0.2,3.1,True
+WFI-0315,Ananya Rao,employee0315@example.com,+1-555-1315,Human Resources,HR Manager,2019-12-01,Active,90200.0,Male,34,10.3,Master of Science,Austin,2,False,7.0,3.2,False
+WFI-0316,Riya Desai,employee0316@example.com,+1-555-1316,Finance,Finance Manager,2021-07-07,Active,137300.0,Male,40,13.6,Master of Science,Toronto,2,False,5.4,4.0,False
+WFI-0317,Arnav Verma,employee0317@example.com,+1-555-1317,Product,Product Owner,2024-08-12,Active,117800.0,Male,31,6.1,Bachelor of Technology,London,3,False,2.3,5,False
+WFI-0318,Sanya Nair,employee0318@example.com,+1-555-1318,Operations,Process Analyst,2026-11-30,Active,58100.0,Female,28,0,Bachelor of Technology,New York,2,False,0,3.1,False
+WFI-0319,Vivaan Chatterjee,employee0319@example.com,+1-555-1319,Product,Product Manager,2026-08-13,Terminated,92800.0,Female,27,1.5,Master of Science,London,1,False,0.3,3.2,True
+WFI-0320,Ira Iyer,employee0320@example.com,+1-555-1320,Engineering,QA Engineer,2026-01-06,Active,109800.0,Male,38,8.9,Master of Science,Remote,4,False,0.9,3.8,False
+WFI-0321,Reyansh Bose,employee0321@example.com,+1-555-1321,Finance,Financial Analyst,2021-11-30,Active,101000.0,Male,34,5.3,PhD,Toronto,1,False,5.0,2.9,False
+WFI-0322,Nisha Patel,employee0322@example.com,+1-555-1322,Product,Product Owner,2026-07-07,Active,104000.0,Female,30,4.2,Master of Science,Bengaluru,3,False,0.4,2.9,False
+WFI-0323,Kiran Kapoor,employee0323@example.com,+1-555-1323,Product,Product Owner,2024-04-25,Terminated,142400.0,Female,44,12.2,MBA,New York,3,False,2.6,1.1,True
+WFI-0324,Aarav Sharma,employee0324@example.com,+1-555-1324,Operations,Operations Executive,2026-11-30,Terminated,67700.0,Male,31,0,Master of Science,Remote,4,True,0,2.9,True
+WFI-0325,Diya Mehta,employee0325@example.com,+1-555-1325,Data & Analytics,Data Analyst,2023-09-19,Active,117900.0,Female,35,9.6,Bachelor of Technology,Toronto,3,False,3.2,2.9,False
+WFI-0326,Kabir Singh,employee0326@example.com,+1-555-1326,Operations,Operations Executive,2022-07-07,Terminated,113300.0,Female,44,13.3,PhD,New York,1,False,4.4,2.9,True
+WFI-0327,Ananya Rao,employee0327@example.com,+1-555-1327,Finance,Payroll Specialist,2026-11-30,Active,72100.0,Male,31,0,Master of Science,Bengaluru,2,False,0,2.9,False
+WFI-0328,Riya Desai,employee0328@example.com,+1-555-1328,Design,UX Designer,2023-03-20,Active,118900.0,Male,40,12.9,PhD,Bengaluru,4,True,3.7,4.1,False
+WFI-0329,Arnav Verma,employee0329@example.com,+1-555-1329,Sales,Sales Manager,2024-08-12,Active,97300.0,Male,30,6.3,PhD,San Francisco,3,True,2.3,1.1,False
+WFI-0330,Sanya Nair,employee0330@example.com,+1-555-1330,Product,Business Analyst,2024-05-31,On Leave,116100.0,Male,40,7.9,Master of Science,London,4,False,2.5,1.9,False
+WFI-0331,Vivaan Chatterjee,employee0331@example.com,+1-555-1331,Engineering,Engineering Manager,2026-11-30,Terminated,80200.0,Female,24,0,Bachelor of Arts,Bengaluru,3,False,0,4.1,True
+WFI-0332,Ira Iyer,employee0332@example.com,+1-555-1332,Design,UI Designer,2015-01-06,Terminated,112700.0,Female,42,15.6,Master of Science,Bengaluru,4,False,11.9,3.2,True
+WFI-0333,Reyansh Bose,employee0333@example.com,+1-555-1333,Finance,Finance Manager,2024-09-18,Terminated,101900.0,Female,39,6.2,Bachelor of Arts,New York,3,False,2.2,1.8,True
+WFI-0334,Nisha Patel,employee0334@example.com,+1-555-1334,Data & Analytics,Business Intelligence Analyst,2023-12-01,Active,111000.0,Male,38,7.6,Bachelor of Science,Austin,2,False,3.0,3.0,False
+WFI-0335,Kiran Kapoor,employee0335@example.com,+1-555-1335,Data & Analytics,Business Intelligence Analyst,2026-08-13,Active,135400.0,Female,40,14.2,MBA,Remote,4,False,0.3,2.9,False
+WFI-0336,Aarav Sharma,employee0336@example.com,+1-555-1336,Operations,Logistics Coordinator,2024-07-07,Active,70700.0,Female,34,2.4,Bachelor of Arts,Austin,3,True,2.4,3.9,False
+WFI-0337,Diya Mehta,employee0337@example.com,+1-555-1337,Finance,Finance Manager,2022-10-25,Active,133200.0,Male,43,11.7,Bachelor of Arts,Bengaluru,3,False,4.1,3.9,False
+WFI-0338,Kabir Singh,employee0338@example.com,+1-555-1338,Sales,Sales Manager,2020-09-18,Active,106000.0,Male,39,11.9,MBA,New York,3,False,6.2,2.9,False
+WFI-0339,Ananya Rao,employee0339@example.com,+1-555-1339,Customer Success,Support Specialist,2019-07-08,Active,98100.0,Female,41,8.0,Master of Science,San Francisco,2,False,7.4,4.1,False
+WFI-0340,Riya Desai,employee0340@example.com,+1-555-1340,Engineering,Software Engineer,2026-09-18,Terminated,105300.0,Female,33,5.2,Master of Science,Bengaluru,1,True,0.2,1.8,True
+WFI-0341,Arnav Verma,employee0341@example.com,+1-555-1341,Finance,Finance Manager,2023-07-08,Terminated,83700.0,Male,35,3.4,Bachelor of Science,San Francisco,3,True,3.4,2.8,True
+WFI-0342,Sanya Nair,employee0342@example.com,+1-555-1342,Human Resources,People Operations Lead,2021-10-25,Active,100900.0,Female,40,6.7,Bachelor of Science,Remote,3,False,5.1,3.8,False
+WFI-0343,Vivaan Chatterjee,employee0343@example.com,+1-555-1343,Finance,Accountant,2019-01-06,Terminated,113900.0,Male,37,10.5,Bachelor of Science,San Francisco,2,False,7.9,2.8,True
+WFI-0344,Ira Iyer,employee0344@example.com,+1-555-1344,Customer Success,Customer Success Manager,2022-07-07,Active,78400.0,Female,32,5.5,Bachelor of Science,Austin,3,False,4.4,3.0,False
+WFI-0345,Reyansh Bose,employee0345@example.com,+1-555-1345,Finance,Accountant,2026-11-30,Terminated,69400.0,Male,30,0,MBA,London,3,False,0,1,True
+WFI-0346,Nisha Patel,employee0346@example.com,+1-555-1346,Operations,Operations Manager,2023-04-26,Active,75500.0,Female,33,5.6,Bachelor of Technology,Austin,3,False,3.6,4.9,False
+WFI-0347,Kiran Kapoor,employee0347@example.com,+1-555-1347,Product,Product Manager,2021-04-25,Terminated,109300.0,Non-binary,33,5.6,Bachelor of Science,London,3,True,5.6,3.2,True
+WFI-0348,Aarav Sharma,employee0348@example.com,+1-555-1348,Marketing,Marketing Manager,2020-07-07,Active,111000.0,Male,41,9.7,PhD,San Francisco,4,False,6.4,3.8,False
+WFI-0349,Diya Mehta,employee0349@example.com,+1-555-1349,Sales,Sales Manager,2020-11-30,Active,115900.0,Female,39,11.0,Bachelor of Science,San Francisco,3,True,6.0,3.1,False
+WFI-0350,Kabir Singh,employee0350@example.com,+1-555-1350,Engineering,QA Engineer,2022-04-25,Active,95800.0,Non-binary,37,4.6,MBA,Bengaluru,4,True,4.6,4.2,False
+WFI-0351,Ananya Rao,employee0351@example.com,+1-555-1351,Finance,Financial Analyst,2025-01-06,On Leave,83700.0,Male,35,4.4,MBA,Toronto,3,False,1.9,3.0,False
+WFI-0352,Riya Desai,employee0352@example.com,+1-555-1352,Data & Analytics,Analytics Manager,2023-03-20,Active,89700.0,Female,31,3.7,Bachelor of Arts,Bengaluru,3,False,3.7,5,False
+WFI-0353,Arnav Verma,employee0353@example.com,+1-555-1353,Marketing,Marketing Executive,2024-09-18,Active,90400.0,Male,32,8.1,PhD,Austin,3,False,2.2,3.8,False
+WFI-0354,Sanya Nair,employee0354@example.com,+1-555-1354,Design,Design Lead,2026-09-18,Active,97100.0,Non-binary,42,10.7,Master of Science,London,4,False,0.2,3.9,False
+WFI-0355,Vivaan Chatterjee,employee0355@example.com,+1-555-1355,Data & Analytics,Data Analyst,2019-01-06,Active,114900.0,Female,35,8.2,Bachelor of Arts,San Francisco,4,False,7.9,3.9,False
+WFI-0356,Ira Iyer,employee0356@example.com,+1-555-1356,Design,UI Designer,2021-08-13,Active,93400.0,Male,33,5.3,Bachelor of Science,New York,4,False,5.3,1,False
+WFI-0357,Reyansh Bose,employee0357@example.com,+1-555-1357,Customer Success,Customer Success Manager,2022-03-20,Active,94100.0,Female,35,10.2,MBA,San Francisco,4,True,4.7,3.0,False
+WFI-0358,Nisha Patel,employee0358@example.com,+1-555-1358,Marketing,SEO Specialist,2026-09-18,Terminated,115900.0,Female,42,10.8,Bachelor of Arts,Toronto,2,True,0.2,2.9,True
+WFI-0359,Kiran Kapoor,employee0359@example.com,+1-555-1359,Operations,Process Analyst,2020-03-19,Active,97600.0,Male,39,11.3,Master of Science,New York,3,True,6.7,2.9,False
+WFI-0360,Aarav Sharma,employee0360@example.com,+1-555-1360,Product,Product Owner,2021-10-25,Active,112900.0,Female,34,5.1,MBA,Austin,4,False,5.1,4.1,False
+WFI-0361,Diya Mehta,employee0361@example.com,+1-555-1361,Design,UX Designer,2024-01-06,Active,72000.0,Female,34,2.9,MBA,San Francisco,4,False,2.9,2.9,False
+WFI-0362,Kabir Singh,employee0362@example.com,+1-555-1362,Finance,Finance Manager,2021-08-13,Active,106600.0,Non-binary,40,7.9,Bachelor of Technology,Remote,3,False,5.3,3.0,False
+WFI-0363,Ananya Rao,employee0363@example.com,+1-555-1363,Operations,Operations Manager,2021-02-11,Active,100800.0,Female,35,7.8,PhD,New York,2,False,5.8,4.1,False
+WFI-0364,Riya Desai,employee0364@example.com,+1-555-1364,Engineering,QA Engineer,2020-01-06,Active,115100.0,Female,34,8.5,Master of Science,Remote,3,False,6.9,4.1,False
+WFI-0365,Arnav Verma,employee0365@example.com,+1-555-1365,Sales,Business Development Manager,2020-02-12,Active,100000.0,Female,39,8.7,Bachelor of Science,Remote,4,False,6.8,4.1,False
+WFI-0366,Sanya Nair,employee0366@example.com,+1-555-1366,Human Resources,HR Manager,2022-10-25,Active,94900.0,Female,39,6.6,MBA,London,4,False,4.1,2.1,False
+WFI-0367,Vivaan Chatterjee,employee0367@example.com,+1-555-1367,Operations,Logistics Coordinator,2026-11-30,Terminated,61100.0,Female,29,0,MBA,New York,4,True,0,5,True
+WFI-0368,Ira Iyer,employee0368@example.com,+1-555-1368,Finance,Accountant,2018-08-13,Active,102400.0,Non-binary,41,8.3,Master of Science,Remote,4,False,8.3,3.9,False
+WFI-0369,Reyansh Bose,employee0369@example.com,+1-555-1369,Data & Analytics,Business Intelligence Analyst,2022-09-18,Active,85600.0,Female,36,4.5,Bachelor of Science,Remote,3,True,4.2,4.1,False
+WFI-0370,Nisha Patel,employee0370@example.com,+1-555-1370,Finance,Financial Analyst,2020-08-12,Active,99900.0,Female,40,7.4,PhD,Toronto,3,False,6.3,1,False
+WFI-0371,Kiran Kapoor,employee0371@example.com,+1-555-1371,Sales,Account Manager,2019-09-19,Active,100100.0,Prefer not to say,32,7.2,PhD,Toronto,1,False,7.2,3.8,False
+WFI-0372,Aarav Sharma,employee0372@example.com,+1-555-1372,Design,UX Designer,2025-03-20,Terminated,85000.0,Female,31,1.7,Bachelor of Science,Remote,4,False,1.7,2.9,True
+WFI-0373,Diya Mehta,employee0373@example.com,+1-555-1373,Design,UX Designer,2020-01-06,Active,101100.0,Female,39,11.1,MBA,Bengaluru,3,False,6.9,4.9,False
+WFI-0374,Kabir Singh,employee0374@example.com,+1-555-1374,Engineering,Engineering Manager,2022-07-07,Active,130000.0,Prefer not to say,39,11.0,PhD,Toronto,3,False,4.4,4.2,False
+WFI-0375,Ananya Rao,employee0375@example.com,+1-555-1375,Data & Analytics,Data Analyst,2024-11-30,Terminated,95500.0,Male,33,2.1,Bachelor of Technology,Toronto,1,False,2.0,2.9,True
+WFI-0376,Riya Desai,employee0376@example.com,+1-555-1376,Product,Business Analyst,2022-09-18,Active,136600.0,Male,37,11.4,Bachelor of Arts,Austin,4,False,4.2,3.2,False
+WFI-0377,Arnav Verma,employee0377@example.com,+1-555-1377,Finance,Financial Analyst,2025-06-01,Active,113600.0,Male,37,11.9,Master of Science,Bengaluru,3,False,1.5,4.0,False
+WFI-0378,Sanya Nair,employee0378@example.com,+1-555-1378,Design,Design Lead,2026-09-18,Terminated,102800.0,Female,37,6.0,PhD,Austin,4,False,0.2,3.9,True
+WFI-0379,Vivaan Chatterjee,employee0379@example.com,+1-555-1379,Data & Analytics,Data Engineer,2021-11-30,Terminated,116400.0,Female,39,7.9,PhD,Austin,1,True,5.0,1,True
+WFI-0380,Ira Iyer,employee0380@example.com,+1-555-1380,Design,Product Designer,2021-03-20,Terminated,94100.0,Prefer not to say,35,5.7,Master of Science,Austin,1,False,5.7,2.0,True
+WFI-0381,Reyansh Bose,employee0381@example.com,+1-555-1381,Engineering,Senior Software Engineer,2025-04-25,Active,80300.0,Female,31,1.6,Bachelor of Arts,Remote,4,False,1.6,3.0,False
+WFI-0382,Nisha Patel,employee0382@example.com,+1-555-1382,Engineering,Engineering Manager,2023-12-01,Active,87500.0,Male,35,3.0,Bachelor of Technology,Toronto,3,True,3.0,3.0,False
+WFI-0383,Kiran Kapoor,employee0383@example.com,+1-555-1383,Design,UI Designer,2021-11-30,Active,85900.0,Male,39,7.7,Bachelor of Arts,New York,4,True,5.0,3.8,False
+WFI-0384,Aarav Sharma,employee0384@example.com,+1-555-1384,Sales,Sales Manager,2018-01-06,Active,100600.0,Male,35,8.9,Bachelor of Science,Remote,4,False,8.9,4.2,False
+WFI-0385,Diya Mehta,employee0385@example.com,+1-555-1385,Data & Analytics,Data Analyst,2021-02-11,Active,92700.0,Female,30,5.8,Bachelor of Science,London,3,False,5.8,1.9,False
+WFI-0386,Kabir Singh,employee0386@example.com,+1-555-1386,Design,Product Designer,2025-02-11,Active,77400.0,Male,27,1.8,Bachelor of Technology,New York,4,False,1.8,4.9,False
+WFI-0387,Ananya Rao,employee0387@example.com,+1-555-1387,Marketing,SEO Specialist,2023-12-01,Active,110800.0,Male,45,13.4,MBA,San Francisco,1,False,3.0,5,False
+WFI-0388,Riya Desai,employee0388@example.com,+1-555-1388,Customer Success,Customer Success Lead,2022-08-13,Active,72200.0,Male,35,4.8,Bachelor of Technology,London,3,False,4.3,2.9,False
+WFI-0389,Arnav Verma,employee0389@example.com,+1-555-1389,Finance,Financial Analyst,2026-09-18,Active,91400.0,Male,35,3.8,Bachelor of Science,Remote,3,False,0.2,4.2,False
+WFI-0390,Sanya Nair,employee0390@example.com,+1-555-1390,Customer Success,Support Specialist,2026-09-18,Active,83500.0,Female,35,3.3,PhD,Toronto,2,False,0.2,3.2,False
+WFI-0391,Vivaan Chatterjee,employee0391@example.com,+1-555-1391,Human Resources,People Operations Lead,2023-01-06,Terminated,76600.0,Male,30,4.6,Master of Science,London,3,False,3.9,2.9,True
+WFI-0392,Ira Iyer,employee0392@example.com,+1-555-1392,Sales,Sales Executive,2020-07-07,Terminated,107900.0,Male,38,9.5,PhD,Bengaluru,4,True,6.4,5,True
+WFI-0393,Reyansh Bose,employee0393@example.com,+1-555-1393,Human Resources,HR Executive,2020-01-06,Active,102600.0,Female,42,10.5,Bachelor of Technology,London,4,False,6.9,3.0,False
+WFI-0394,Nisha Patel,employee0394@example.com,+1-555-1394,Product,Product Manager,2020-09-18,Active,112500.0,Female,37,7.2,Master of Science,Bengaluru,3,False,6.2,3.0,False
+WFI-0395,Kiran Kapoor,employee0395@example.com,+1-555-1395,Customer Success,Customer Success Lead,2026-11-30,Terminated,57200.0,Female,28,0,MBA,Austin,4,False,0,2.9,True
+WFI-0396,Aarav Sharma,employee0396@example.com,+1-555-1396,Sales,Business Development Manager,2020-01-06,Terminated,95800.0,Female,34,6.9,Bachelor of Science,San Francisco,3,True,6.9,1.9,True
+WFI-0397,Diya Mehta,employee0397@example.com,+1-555-1397,Data & Analytics,Data Engineer,2026-07-07,Active,104800.0,Female,36,10.4,PhD,Remote,3,False,0.4,2.8,False
+WFI-0398,Kabir Singh,employee0398@example.com,+1-555-1398,Customer Success,Support Specialist,2023-08-13,Active,90700.0,Male,32,7.8,PhD,San Francisco,1,False,3.3,2.2,False
+WFI-0399,Ananya Rao,employee0399@example.com,+1-555-1399,Human Resources,People Operations Lead,2025-06-01,Terminated,84600.0,Female,28,1.5,PhD,San Francisco,3,False,1.5,2.9,True
+WFI-0400,Riya Desai,employee0400@example.com,+1-555-1400,Marketing,Marketing Manager,2018-10-25,Active,93300.0,Male,34,8.1,Bachelor of Arts,Bengaluru,3,False,8.1,2.0,False
+WFI-0401,Arnav Verma,employee0401@example.com,+1-555-1401,Human Resources,HR Executive,2025-06-01,Active,84700.0,Female,33,7.3,Master of Science,London,3,False,1.5,4.1,False
+WFI-0402,Sanya Nair,employee0402@example.com,+1-555-1402,Finance,Finance Manager,2019-08-13,Active,105100.0,Female,33,7.3,Bachelor of Technology,Toronto,2,True,7.3,2.9,False
+WFI-0403,Vivaan Chatterjee,employee0403@example.com,+1-555-1403,Marketing,Marketing Executive,2022-06-01,Terminated,89600.0,Female,36,8.6,PhD,Toronto,3,True,4.5,4.1,True
+WFI-0404,Ira Iyer,employee0404@example.com,+1-555-1404,Finance,Payroll Specialist,2024-07-07,Active,109600.0,Male,30,6.3,Bachelor of Science,Bengaluru,3,False,2.4,3.0,False
+WFI-0405,Reyansh Bose,employee0405@example.com,+1-555-1405,Finance,Finance Manager,2023-09-19,Active,119900.0,Female,34,9.8,Bachelor of Technology,San Francisco,4,False,3.2,2.1,False
+WFI-0406,Nisha Patel,employee0406@example.com,+1-555-1406,Marketing,Marketing Manager,2026-10-25,Active,74800.0,Female,30,0.1,Master of Science,London,3,False,0.1,3.1,False
+WFI-0407,Kiran Kapoor,employee0407@example.com,+1-555-1407,Marketing,Content Strategist,2020-04-25,Terminated,88100.0,Female,39,6.6,Bachelor of Technology,Toronto,3,False,6.6,3.1,True
+WFI-0408,Aarav Sharma,employee0408@example.com,+1-555-1408,Customer Success,Support Specialist,2023-10-25,On Leave,94000.0,Male,35,7.7,Master of Science,Toronto,3,True,3.1,3.9,False
+WFI-0409,Diya Mehta,employee0409@example.com,+1-555-1409,Design,UI Designer,2026-11-30,Active,74300.0,Female,33,0,PhD,New York,4,False,0,3.2,False
+WFI-0410,Kabir Singh,employee0410@example.com,+1-555-1410,Human Resources,People Operations Lead,2026-11-30,Active,66900.0,Female,27,0,Bachelor of Technology,San Francisco,4,False,0,2.2,False
+WFI-0411,Ananya Rao,employee0411@example.com,+1-555-1411,Sales,Account Manager,2022-09-18,Active,93300.0,Female,40,8.6,Bachelor of Technology,San Francisco,4,True,4.2,4.1,False
+WFI-0412,Riya Desai,employee0412@example.com,+1-555-1412,Human Resources,HR Manager,2024-03-19,Active,131700.0,Male,47,16.2,PhD,Austin,4,False,2.7,2.0,False
+WFI-0413,Arnav Verma,employee0413@example.com,+1-555-1413,Sales,Sales Executive,2023-07-08,Active,113800.0,Male,40,9.4,Master of Science,San Francisco,4,True,3.4,2.8,False
+WFI-0414,Sanya Nair,employee0414@example.com,+1-555-1414,Design,Product Designer,2022-11-30,Active,84800.0,Female,28,4.0,Master of Science,Remote,3,True,4.0,3.2,False
+WFI-0415,Vivaan Chatterjee,employee0415@example.com,+1-555-1415,Customer Success,Customer Success Lead,2021-09-18,Active,85100.0,Female,33,6.1,Bachelor of Science,London,1,False,5.2,3.2,False
+WFI-0416,Ira Iyer,employee0416@example.com,+1-555-1416,Product,Associate Product Manager,2026-11-30,Active,90300.0,Female,26,0,Bachelor of Science,London,3,False,0,3.1,False
+WFI-0417,Reyansh Bose,employee0417@example.com,+1-555-1417,Operations,Logistics Coordinator,2022-03-20,Active,90400.0,Male,34,6.7,MBA,San Francisco,3,True,4.7,4.0,False
+WFI-0418,Nisha Patel,employee0418@example.com,+1-555-1418,Sales,Account Manager,2026-11-30,Terminated,76000.0,Female,33,0,PhD,Austin,3,False,0,2.9,True
+WFI-0419,Kiran Kapoor,employee0419@example.com,+1-555-1419,Engineering,Engineering Manager,2026-11-30,Active,91000.0,Female,26,0,Bachelor of Arts,Remote,3,False,0,2.8,False
+WFI-0420,Aarav Sharma,employee0420@example.com,+1-555-1420,Finance,Finance Manager,2024-09-18,Active,78900.0,Female,30,2.2,Bachelor of Technology,Remote,1,False,2.2,4.0,False
+WFI-0421,Diya Mehta,employee0421@example.com,+1-555-1421,Marketing,Content Strategist,2022-10-25,Terminated,76000.0,Male,39,6.1,MBA,London,4,True,4.1,5,True
+WFI-0422,Kabir Singh,employee0422@example.com,+1-555-1422,Operations,Operations Executive,2020-03-19,Active,89400.0,Female,38,6.7,Bachelor of Arts,London,4,False,6.7,4.9,False
+WFI-0423,Ananya Rao,employee0423@example.com,+1-555-1423,Human Resources,People Operations Lead,2018-07-07,Active,130600.0,Female,41,14.9,Bachelor of Science,San Francisco,4,True,8.4,2.2,False
+WFI-0424,Riya Desai,employee0424@example.com,+1-555-1424,Product,Business Analyst,2019-10-25,Active,127500.0,Non-binary,47,14.9,PhD,London,3,False,7.1,2.9,False
+WFI-0425,Arnav Verma,employee0425@example.com,+1-555-1425,Data & Analytics,Analytics Manager,2026-02-11,Active,111200.0,Male,34,9.0,MBA,Remote,4,False,0.8,4.1,False
+WFI-0426,Sanya Nair,employee0426@example.com,+1-555-1426,Customer Success,Customer Success Manager,2023-04-26,Active,78400.0,Prefer not to say,36,6.9,Bachelor of Arts,San Francisco,3,False,3.6,3.1,False
+WFI-0427,Vivaan Chatterjee,employee0427@example.com,+1-555-1427,Data & Analytics,Data Analyst,2025-04-25,Active,105300.0,Female,38,6.7,Bachelor of Arts,Bengaluru,3,False,1.6,2.8,False
+WFI-0428,Ira Iyer,employee0428@example.com,+1-555-1428,Operations,Operations Manager,2022-01-06,Active,79300.0,Male,33,6.7,Master of Science,London,2,True,4.9,3.8,False
+WFI-0429,Reyansh Bose,employee0429@example.com,+1-555-1429,Finance,Payroll Specialist,2018-11-30,Terminated,113700.0,Male,38,9.1,PhD,San Francisco,3,False,8.0,3.9,True
+WFI-0430,Nisha Patel,employee0430@example.com,+1-555-1430,Finance,Accountant,2019-07-08,Active,127600.0,Non-binary,42,15.9,Bachelor of Technology,Bengaluru,2,False,7.4,3.2,False
+WFI-0431,Kiran Kapoor,employee0431@example.com,+1-555-1431,Engineering,Senior Software Engineer,2026-09-18,Terminated,98600.0,Male,32,5.3,MBA,Austin,4,True,0.2,3.1,True
+WFI-0432,Aarav Sharma,employee0432@example.com,+1-555-1432,Marketing,Marketing Executive,2025-03-20,Active,90300.0,Male,33,7.3,PhD,San Francisco,4,False,1.7,4.0,False
+WFI-0433,Diya Mehta,employee0433@example.com,+1-555-1433,Engineering,Software Engineer,2019-06-01,Terminated,119600.0,Male,37,7.8,PhD,Bengaluru,2,True,7.5,2.8,True
+WFI-0434,Kabir Singh,employee0434@example.com,+1-555-1434,Customer Success,Customer Success Lead,2021-07-07,Active,104000.0,Male,44,10.5,MBA,Bengaluru,3,False,5.4,3.9,False
+WFI-0435,Ananya Rao,employee0435@example.com,+1-555-1435,Product,Product Manager,2019-03-20,Terminated,131200.0,Male,35,8.5,Bachelor of Science,San Francisco,2,False,7.7,4.8,True
+WFI-0436,Riya Desai,employee0436@example.com,+1-555-1436,Marketing,Marketing Executive,2025-08-13,Terminated,78400.0,Female,35,4.8,PhD,Bengaluru,2,False,1.3,2.0,True
+WFI-0437,Arnav Verma,employee0437@example.com,+1-555-1437,Human Resources,Talent Acquisition Specialist,2026-11-30,Active,70100.0,Female,27,0,PhD,Bengaluru,3,True,0,4.1,False
+WFI-0438,Sanya Nair,employee0438@example.com,+1-555-1438,Sales,Account Manager,2026-08-13,Active,60800.0,Male,29,0.3,Bachelor of Science,Remote,4,True,0.3,3.0,False
+WFI-0439,Vivaan Chatterjee,employee0439@example.com,+1-555-1439,Human Resources,Talent Acquisition Specialist,2023-10-25,Active,79700.0,Female,35,3.1,Bachelor of Arts,Bengaluru,4,True,3.1,2.9,False
+WFI-0440,Ira Iyer,employee0440@example.com,+1-555-1440,Finance,Financial Analyst,2024-01-06,Active,123900.0,Male,44,14.8,Bachelor of Science,New York,3,True,2.9,4.0,False
+WFI-0441,Reyansh Bose,employee0441@example.com,+1-555-1441,Marketing,Marketing Executive,2023-04-26,Active,93900.0,Male,39,10.1,MBA,New York,3,True,3.6,4.2,False
+WFI-0442,Nisha Patel,employee0442@example.com,+1-555-1442,Finance,Finance Manager,2023-03-20,Terminated,81900.0,Female,28,4.2,MBA,Toronto,2,True,3.7,1,True
+WFI-0443,Kiran Kapoor,employee0443@example.com,+1-555-1443,Customer Success,Customer Success Manager,2024-05-31,Active,91500.0,Female,29,5.2,PhD,London,4,False,2.5,3.9,False
+WFI-0444,Aarav Sharma,employee0444@example.com,+1-555-1444,Operations,Logistics Coordinator,2023-08-13,Terminated,107500.0,Female,38,12.4,Master of Science,Remote,3,True,3.3,2.0,True
+WFI-0445,Diya Mehta,employee0445@example.com,+1-555-1445,Design,Design Lead,2026-11-30,Active,63500.0,Male,29,0,Bachelor of Science,Toronto,3,False,0,2.8,False
+WFI-0446,Kabir Singh,employee0446@example.com,+1-555-1446,Engineering,Engineering Manager,2022-04-25,Active,107800.0,Female,40,7.7,Master of Science,Remote,2,False,4.6,3.1,False
+WFI-0447,Ananya Rao,employee0447@example.com,+1-555-1447,Data & Analytics,Data Analyst,2025-08-13,Active,98800.0,Male,37,7.7,Bachelor of Arts,Remote,4,False,1.3,3.1,False
+WFI-0448,Riya Desai,employee0448@example.com,+1-555-1448,Marketing,SEO Specialist,2024-11-30,Terminated,104700.0,Male,35,9.7,PhD,San Francisco,3,False,2.0,3.0,True
+WFI-0449,Arnav Verma,employee0449@example.com,+1-555-1449,Human Resources,HR Executive,2025-08-13,Terminated,94700.0,Female,41,8.3,Master of Science,London,2,True,1.3,3.1,True
+WFI-0450,Sanya Nair,employee0450@example.com,+1-555-1450,Product,Associate Product Manager,2022-04-25,On Leave,117600.0,Male,37,6.8,Bachelor of Arts,Bengaluru,4,False,4.6,2.1,False
+WFI-0451,Vivaan Chatterjee,employee0451@example.com,+1-555-1451,Product,Product Owner,2026-09-18,Active,124900.0,Male,40,11.9,MBA,Bengaluru,3,False,0.2,3.9,False
+WFI-0452,Ira Iyer,employee0452@example.com,+1-555-1452,Sales,Sales Manager,2025-03-20,Terminated,65300.0,Female,28,1.7,Master of Science,Remote,2,False,1.7,4.0,True
+WFI-0453,Reyansh Bose,employee0453@example.com,+1-555-1453,Sales,Business Development Manager,2025-04-25,Terminated,68600.0,Male,26,1.6,Bachelor of Technology,London,2,False,1.6,2.8,True
+WFI-0454,Nisha Patel,employee0454@example.com,+1-555-1454,Data & Analytics,Business Intelligence Analyst,2023-08-13,Active,84300.0,Female,27,3.3,Bachelor of Arts,San Francisco,4,False,3.3,3.9,False
+WFI-0455,Kiran Kapoor,employee0455@example.com,+1-555-1455,Human Resources,HR Executive,2026-09-18,Active,108900.0,Male,38,11.3,PhD,London,3,False,0.2,3.1,False
+WFI-0456,Aarav Sharma,employee0456@example.com,+1-555-1456,Operations,Operations Manager,2022-08-13,Active,76900.0,Male,31,4.4,Master of Science,Austin,3,False,4.3,3.8,False
+WFI-0457,Diya Mehta,employee0457@example.com,+1-555-1457,Finance,Payroll Specialist,2023-04-26,Active,99400.0,Female,33,5.6,PhD,Toronto,3,False,3.6,4.9,False
+WFI-0458,Kabir Singh,employee0458@example.com,+1-555-1458,Finance,Accountant,2021-08-13,Active,97700.0,Female,38,9.1,Master of Science,Bengaluru,4,False,5.3,4.0,False
+WFI-0459,Ananya Rao,employee0459@example.com,+1-555-1459,Finance,Finance Manager,2024-05-31,Active,108000.0,Male,37,6.4,PhD,San Francisco,3,False,2.5,5,False
+WFI-0460,Riya Desai,employee0460@example.com,+1-555-1460,Operations,Operations Manager,2022-06-01,Active,83300.0,Male,36,4.5,PhD,Bengaluru,1,False,4.5,4.1,False
+WFI-0461,Arnav Verma,employee0461@example.com,+1-555-1461,Design,Product Designer,2026-09-18,Active,108300.0,Prefer not to say,35,9.1,PhD,Toronto,3,True,0.2,4.1,False
+WFI-0462,Sanya Nair,employee0462@example.com,+1-555-1462,Engineering,Engineering Manager,2020-04-25,Terminated,128000.0,Female,35,10.9,Master of Science,San Francisco,4,False,6.6,3.1,True
+WFI-0463,Vivaan Chatterjee,employee0463@example.com,+1-555-1463,Marketing,Content Strategist,2025-04-25,Terminated,88800.0,Male,31,7.4,Bachelor of Technology,Remote,1,False,1.6,3.8,True
+WFI-0464,Ira Iyer,employee0464@example.com,+1-555-1464,Data & Analytics,Data Analyst,2020-07-07,Active,108400.0,Male,30,6.4,MBA,Toronto,4,False,6.4,3.1,False
+WFI-0465,Reyansh Bose,employee0465@example.com,+1-555-1465,Operations,Logistics Coordinator,2022-08-13,Terminated,79100.0,Male,35,4.3,PhD,San Francisco,2,False,4.3,3.1,True
+WFI-0466,Nisha Patel,employee0466@example.com,+1-555-1466,Product,Product Manager,2025-01-06,Active,106900.0,Female,32,4.9,Bachelor of Science,Toronto,3,True,1.9,2.9,False
+WFI-0467,Kiran Kapoor,employee0467@example.com,+1-555-1467,Finance,Payroll Specialist,2022-10-25,Terminated,88800.0,Male,31,4.1,Bachelor of Arts,New York,2,False,4.1,2.9,True
+WFI-0468,Aarav Sharma,employee0468@example.com,+1-555-1468,Human Resources,HR Manager,2024-09-18,Active,103900.0,Male,41,11.7,MBA,Remote,2,False,2.2,4.1,False
+WFI-0469,Diya Mehta,employee0469@example.com,+1-555-1469,Human Resources,People Operations Lead,2018-09-18,Active,117600.0,Female,40,12.4,Bachelor of Arts,San Francisco,2,False,8.2,3.8,False
+WFI-0470,Kabir Singh,employee0470@example.com,+1-555-1470,Customer Success,Customer Success Manager,2026-04-25,Active,88100.0,Female,30,5.9,MBA,San Francisco,3,False,0.6,2.1,False
+WFI-0471,Ananya Rao,employee0471@example.com,+1-555-1471,Product,Product Owner,2025-11-30,Active,140500.0,Female,40,12.6,MBA,Bengaluru,3,False,1.0,1,False
+WFI-0472,Riya Desai,employee0472@example.com,+1-555-1472,Design,Design Lead,2024-02-12,Active,101800.0,Female,41,8.0,Bachelor of Science,San Francisco,3,False,2.8,3.0,False
+WFI-0473,Arnav Verma,employee0473@example.com,+1-555-1473,Customer Success,Support Specialist,2024-05-31,Active,68800.0,Female,26,2.5,PhD,Toronto,3,False,2.5,3.2,False
+WFI-0474,Sanya Nair,employee0474@example.com,+1-555-1474,Finance,Payroll Specialist,2026-03-20,Terminated,110800.0,Female,33,7.1,PhD,San Francisco,2,True,0.7,3.8,True
+WFI-0475,Vivaan Chatterjee,employee0475@example.com,+1-555-1475,Human Resources,HR Executive,2020-07-07,Active,100700.0,Non-binary,30,6.4,Bachelor of Technology,Austin,3,False,6.4,3.2,False
+WFI-0476,Ira Iyer,employee0476@example.com,+1-555-1476,Product,Product Owner,2025-01-06,Active,105500.0,Female,32,1.9,Master of Science,New York,4,True,1.9,2.9,False
+WFI-0477,Reyansh Bose,employee0477@example.com,+1-555-1477,Design,UI Designer,2026-09-18,Active,90500.0,Male,34,6.2,Bachelor of Technology,Bengaluru,3,False,0.2,4.1,False
+WFI-0478,Nisha Patel,employee0478@example.com,+1-555-1478,Marketing,SEO Specialist,2026-09-18,Active,67200.0,Male,29,2.0,PhD,Bengaluru,4,False,0.2,3.0,False
+WFI-0479,Kiran Kapoor,employee0479@example.com,+1-555-1479,Sales,Business Development Manager,2026-11-30,Terminated,63400.0,Female,29,0,Bachelor of Science,Austin,4,False,0,2.9,True
+WFI-0480,Aarav Sharma,employee0480@example.com,+1-555-1480,Engineering,Engineering Manager,2016-08-12,Active,110500.0,Female,44,10.6,PhD,New York,3,False,10.3,5,False
+WFI-0481,Diya Mehta,employee0481@example.com,+1-555-1481,Human Resources,HR Manager,2024-04-25,Active,70400.0,Female,27,2.6,Bachelor of Science,San Francisco,4,False,2.6,2.9,False
+WFI-0482,Kabir Singh,employee0482@example.com,+1-555-1482,Product,Associate Product Manager,2022-03-20,Active,108600.0,Male,34,4.7,Bachelor of Arts,Toronto,3,False,4.7,3.1,False
+WFI-0483,Ananya Rao,employee0483@example.com,+1-555-1483,Marketing,Content Strategist,2021-01-06,Active,94600.0,Female,35,5.9,Bachelor of Science,New York,2,False,5.9,2.9,False
+WFI-0484,Riya Desai,employee0484@example.com,+1-555-1484,Operations,Operations Manager,2024-03-19,Active,101600.0,Male,43,15.3,MBA,Bengaluru,2,False,2.7,4.1,False
+WFI-0485,Arnav Verma,employee0485@example.com,+1-555-1485,Sales,Sales Manager,2026-09-18,Terminated,83500.0,Male,35,2.6,Master of Science,Austin,4,True,0.2,2.9,True
+WFI-0486,Sanya Nair,employee0486@example.com,+1-555-1486,Operations,Operations Manager,2025-11-30,Active,71800.0,Female,35,4.7,Master of Science,Austin,2,False,1.0,3.2,False
+WFI-0487,Vivaan Chatterjee,employee0487@example.com,+1-555-1487,Customer Success,Support Specialist,2018-11-30,Active,88100.0,Female,33,8.0,Master of Science,Austin,3,False,8.0,3.9,False
+WFI-0488,Ira Iyer,employee0488@example.com,+1-555-1488,Product,Product Manager,2018-03-20,Active,119100.0,Male,42,12.3,Bachelor of Science,New York,3,False,8.7,4.0,False
+WFI-0489,Reyansh Bose,employee0489@example.com,+1-555-1489,Data & Analytics,Analytics Manager,2023-01-06,On Leave,108300.0,Male,39,7.7,Bachelor of Technology,Bengaluru,2,False,3.9,3.1,False
+WFI-0490,Nisha Patel,employee0490@example.com,+1-555-1490,Operations,Operations Manager,2024-10-24,Active,68000.0,Female,29,2.1,MBA,London,3,True,2.1,3.0,False
+WFI-0491,Kiran Kapoor,employee0491@example.com,+1-555-1491,Engineering,Engineering Manager,2026-09-18,Active,120400.0,Male,37,9.6,PhD,San Francisco,3,True,0.2,3.2,False
+WFI-0492,Aarav Sharma,employee0492@example.com,+1-555-1492,Design,Product Designer,2025-04-25,Active,74300.0,Male,31,1.6,Bachelor of Technology,Remote,4,False,1.6,2.1,False
+WFI-0493,Diya Mehta,employee0493@example.com,+1-555-1493,Sales,Sales Executive,2021-09-18,Terminated,84600.0,Male,38,5.2,MBA,Bengaluru,2,False,5.2,3.1,True
+WFI-0494,Kabir Singh,employee0494@example.com,+1-555-1494,Engineering,Software Engineer,2019-06-01,Active,111800.0,Male,37,12.0,Bachelor of Arts,Bengaluru,2,True,7.5,4.8,False
+WFI-0495,Ananya Rao,employee0495@example.com,+1-555-1495,Human Resources,HR Manager,2018-04-25,Active,102100.0,Female,33,8.6,Bachelor of Science,London,4,False,8.6,3.1,False
+WFI-0496,Riya Desai,employee0496@example.com,+1-555-1496,Human Resources,HR Manager,2024-09-18,Active,93700.0,Female,38,5.0,Bachelor of Arts,Remote,3,True,2.2,4.1,False
+WFI-0497,Arnav Verma,employee0497@example.com,+1-555-1497,Design,Design Lead,2019-01-06,Active,133100.0,Male,52,18.6,Bachelor of Arts,Toronto,2,True,7.9,4.0,False
+WFI-0498,Sanya Nair,employee0498@example.com,+1-555-1498,Finance,Accountant,2025-07-07,Active,101400.0,Male,36,7.5,PhD,Remote,3,True,1.4,2.9,False
+WFI-0499,Vivaan Chatterjee,employee0499@example.com,+1-555-1499,Sales,Sales Manager,2021-03-20,Active,96500.0,Male,34,8.9,Bachelor of Technology,New York,3,True,5.7,3.1,False
+WFI-0500,Ira Iyer,employee0500@example.com,+1-555-1500,Operations,Logistics Coordinator,2026-09-18,Terminated,78100.0,Male,31,4.3,Bachelor of Arts,London,2,True,0.2,3.9,True
+WFI-0501,Reyansh Bose,employee0501@example.com,+1-555-1501,Customer Success,Support Specialist,2026-09-18,Active,102100.0,Female,42,12.0,Master of Science,Bengaluru,3,False,0.2,5,False
+WFI-0502,Nisha Patel,employee0502@example.com,+1-555-1502,Data & Analytics,Analytics Manager,2020-02-12,Active,102800.0,Male,36,6.8,Master of Science,Austin,4,False,6.8,4.1,False
+WFI-0503,Kiran Kapoor,employee0503@example.com,+1-555-1503,Engineering,Engineering Manager,2024-02-12,Active,91300.0,Male,30,4.4,MBA,Bengaluru,3,False,2.8,1,False
+WFI-0504,Aarav Sharma,employee0504@example.com,+1-555-1504,Product,Business Analyst,2025-08-13,Terminated,93000.0,Female,30,1.3,Bachelor of Arts,Remote,1,True,1.3,3.0,True
+WFI-0505,Diya Mehta,employee0505@example.com,+1-555-1505,Design,UX Designer,2019-12-01,Active,105300.0,Female,38,10.5,MBA,San Francisco,3,True,7.0,4.1,False
+WFI-0506,Kabir Singh,employee0506@example.com,+1-555-1506,Design,UI Designer,2025-11-30,Terminated,97200.0,Male,39,10.7,PhD,Toronto,3,True,1.0,2.9,True
+WFI-0507,Ananya Rao,employee0507@example.com,+1-555-1507,Data & Analytics,Data Analyst,2026-09-18,Active,88100.0,Male,30,2.2,MBA,London,4,True,0.2,4.0,False
+WFI-0508,Riya Desai,employee0508@example.com,+1-555-1508,Sales,Business Development Manager,2025-08-13,Terminated,114500.0,Female,37,10.7,Bachelor of Arts,Toronto,3,True,1.3,3.9,True
+WFI-0509,Arnav Verma,employee0509@example.com,+1-555-1509,Design,UI Designer,2024-08-12,Terminated,145100.0,Female,45,15.8,PhD,San Francisco,2,True,2.3,3.0,True
+WFI-0510,Sanya Nair,employee0510@example.com,+1-555-1510,Data & Analytics,Data Engineer,2023-09-19,Active,100800.0,Female,34,3.2,MBA,Toronto,4,False,3.2,2.0,False
+WFI-0511,Vivaan Chatterjee,employee0511@example.com,+1-555-1511,Human Resources,Talent Acquisition Specialist,2026-06-01,Active,84200.0,Male,30,3.4,Bachelor of Arts,London,3,True,0.5,4.8,False
+WFI-0512,Ira Iyer,employee0512@example.com,+1-555-1512,Sales,Account Manager,2021-11-30,Active,74700.0,Female,35,5.0,Master of Science,Remote,3,False,5.0,3.1,False
+WFI-0513,Reyansh Bose,employee0513@example.com,+1-555-1513,Marketing,Marketing Manager,2023-03-20,Terminated,109000.0,Male,35,10.1,Bachelor of Science,Remote,1,True,3.7,3.2,True
+WFI-0514,Nisha Patel,employee0514@example.com,+1-555-1514,Sales,Sales Executive,2026-09-18,Active,80300.0,Male,36,4.5,Bachelor of Science,Austin,4,False,0.2,2.9,False
+WFI-0515,Kiran Kapoor,employee0515@example.com,+1-555-1515,Design,Product Designer,2019-03-20,Active,110800.0,Female,40,7.7,Master of Science,New York,3,False,7.7,4.8,False
+WFI-0516,Aarav Sharma,employee0516@example.com,+1-555-1516,Marketing,SEO Specialist,2025-04-25,Active,75300.0,Female,35,5.4,MBA,Austin,3,False,1.6,4.2,False
+WFI-0517,Diya Mehta,employee0517@example.com,+1-555-1517,Engineering,Software Engineer,2023-01-06,Active,145400.0,Female,38,12.2,MBA,Austin,1,False,3.9,3.1,False
+WFI-0518,Kabir Singh,employee0518@example.com,+1-555-1518,Operations,Process Analyst,2026-09-18,Terminated,93200.0,Female,36,7.1,Bachelor of Arts,Austin,4,True,0.2,3.1,True
+WFI-0519,Ananya Rao,employee0519@example.com,+1-555-1519,Sales,Sales Executive,2022-08-13,Active,94200.0,Male,37,11.0,Bachelor of Arts,San Francisco,2,False,4.3,2.1,False
+WFI-0520,Riya Desai,employee0520@example.com,+1-555-1520,Operations,Operations Manager,2024-08-12,Terminated,71400.0,Male,27,2.6,Bachelor of Technology,Toronto,2,False,2.3,1,True
+WFI-0521,Arnav Verma,employee0521@example.com,+1-555-1521,Human Resources,Talent Acquisition Specialist,2025-07-07,Terminated,88300.0,Female,36,9.3,MBA,New York,2,True,1.4,2.2,True
+WFI-0522,Sanya Nair,employee0522@example.com,+1-555-1522,Engineering,DevOps Engineer,2019-10-25,Active,96700.0,Female,40,7.1,Bachelor of Science,San Francisco,3,True,7.1,4.1,False
+WFI-0523,Vivaan Chatterjee,employee0523@example.com,+1-555-1523,Customer Success,Customer Success Manager,2022-09-18,Active,93400.0,Female,31,7.1,PhD,New York,4,True,4.2,2.9,False
+WFI-0524,Ira Iyer,employee0524@example.com,+1-555-1524,Customer Success,Customer Success Manager,2025-01-06,Active,98200.0,Male,32,7.9,MBA,Bengaluru,3,False,1.9,3.0,False
+WFI-0525,Reyansh Bose,employee0525@example.com,+1-555-1525,Operations,Logistics Coordinator,2021-04-25,Active,86700.0,Female,36,5.6,Bachelor of Technology,Austin,4,False,5.6,1.2,False
+WFI-0526,Nisha Patel,employee0526@example.com,+1-555-1526,Engineering,Engineering Manager,2025-11-30,Terminated,136300.0,Male,48,17.2,Bachelor of Technology,London,4,True,1.0,2.9,True
+WFI-0527,Kiran Kapoor,employee0527@example.com,+1-555-1527,Finance,Finance Manager,2024-07-07,Terminated,95800.0,Female,40,9.0,Master of Science,Remote,1,False,2.4,1.8,True
+WFI-0528,Aarav Sharma,employee0528@example.com,+1-555-1528,Marketing,Marketing Executive,2026-11-30,Active,70200.0,Male,28,0,Bachelor of Arts,New York,4,False,0,3.8,False
+WFI-0529,Diya Mehta,employee0529@example.com,+1-555-1529,Finance,Financial Analyst,2024-01-06,Active,133300.0,Male,45,12.8,Master of Science,Toronto,4,False,2.9,4.0,False
+WFI-0530,Kabir Singh,employee0530@example.com,+1-555-1530,Design,UX Designer,2026-03-20,Active,102500.0,Male,37,8.3,Bachelor of Science,Toronto,2,False,0.7,2.0,False
+WFI-0531,Ananya Rao,employee0531@example.com,+1-555-1531,Operations,Operations Executive,2021-04-25,Active,119800.0,Male,43,12.9,Master of Science,Bengaluru,3,False,5.6,2.9,False
+WFI-0532,Riya Desai,employee0532@example.com,+1-555-1532,Engineering,Engineering Manager,2025-10-25,Terminated,92600.0,Female,25,1.1,Bachelor of Technology,Remote,2,False,1.1,5,True
+WFI-0533,Arnav Verma,employee0533@example.com,+1-555-1533,Design,Product Designer,2026-11-30,Active,65000.0,Male,29,0,Bachelor of Technology,San Francisco,3,False,0,3.1,False
+WFI-0534,Sanya Nair,employee0534@example.com,+1-555-1534,Human Resources,HR Executive,2023-03-20,Active,84100.0,Female,30,4.2,Bachelor of Science,Austin,3,False,3.7,1.8,False
+WFI-0535,Vivaan Chatterjee,employee0535@example.com,+1-555-1535,Product,Associate Product Manager,2026-11-30,Terminated,98000.0,Male,25,0,Master of Science,New York,3,True,0,4.0,True
+WFI-0536,Ira Iyer,employee0536@example.com,+1-555-1536,Marketing,Content Strategist,2025-08-13,Active,96900.0,Female,37,8.5,Bachelor of Science,New York,2,False,1.3,2.8,False
+WFI-0537,Reyansh Bose,employee0537@example.com,+1-555-1537,Operations,Logistics Coordinator,2024-09-18,Active,69300.0,Female,32,2.2,Bachelor of Science,San Francisco,3,False,2.2,4.0,False
+WFI-0538,Nisha Patel,employee0538@example.com,+1-555-1538,Customer Success,Support Specialist,2021-02-11,Active,86600.0,Female,33,5.9,Bachelor of Technology,Bengaluru,1,False,5.8,3.1,False
+WFI-0539,Kiran Kapoor,employee0539@example.com,+1-555-1539,Sales,Sales Manager,2022-10-25,Terminated,80800.0,Female,35,4.1,Bachelor of Arts,New York,2,False,4.1,4.9,True
+WFI-0540,Aarav Sharma,employee0540@example.com,+1-555-1540,Product,Business Analyst,2018-01-06,Active,128000.0,Male,39,8.9,Bachelor of Technology,San Francisco,3,False,8.9,3.0,False
+WFI-0541,Diya Mehta,employee0541@example.com,+1-555-1541,Sales,Business Development Manager,2021-10-25,Terminated,97900.0,Non-binary,37,9.6,Bachelor of Science,San Francisco,1,False,5.1,1.9,True
+WFI-0542,Kabir Singh,employee0542@example.com,+1-555-1542,Sales,Business Development Manager,2021-02-11,Active,95200.0,Male,39,5.8,Bachelor of Technology,San Francisco,2,True,5.8,3.0,False
+WFI-0543,Ananya Rao,employee0543@example.com,+1-555-1543,Sales,Sales Manager,2021-04-25,Active,111800.0,Male,49,17.2,Bachelor of Science,Austin,1,False,5.6,1.9,False
+WFI-0544,Riya Desai,employee0544@example.com,+1-555-1544,Customer Success,Customer Success Manager,2023-04-26,Active,110700.0,Male,51,18.6,Bachelor of Technology,London,3,False,3.6,3.1,False
+WFI-0545,Arnav Verma,employee0545@example.com,+1-555-1545,Design,Design Lead,2025-08-13,Active,103400.0,Male,34,6.3,Bachelor of Arts,Remote,2,False,1.3,2.9,False
+WFI-0546,Sanya Nair,employee0546@example.com,+1-555-1546,Sales,Sales Executive,2021-04-25,Active,74600.0,Female,34,5.6,Bachelor of Technology,London,4,False,5.6,3.1,False
+WFI-0547,Vivaan Chatterjee,employee0547@example.com,+1-555-1547,Finance,Financial Analyst,2018-04-25,Active,144200.0,Female,44,17.0,MBA,New York,4,True,8.6,1.1,False
+WFI-0548,Ira Iyer,employee0548@example.com,+1-555-1548,Design,UI Designer,2026-09-18,Active,99200.0,Female,36,5.4,Bachelor of Science,New York,3,True,0.2,5,False
+WFI-0549,Reyansh Bose,employee0549@example.com,+1-555-1549,Sales,Sales Manager,2020-04-25,Active,111500.0,Male,45,13.5,MBA,New York,4,True,6.6,1,False
+WFI-0550,Nisha Patel,employee0550@example.com,+1-555-1550,Marketing,Content Strategist,2026-03-20,Active,93400.0,Male,37,8.2,Bachelor of Arts,Toronto,3,False,0.7,2.1,False
+WFI-0551,Kiran Kapoor,employee0551@example.com,+1-555-1551,Product,Associate Product Manager,2022-06-01,Active,102200.0,Male,38,4.5,MBA,London,3,False,4.5,5,False
+WFI-0552,Aarav Sharma,employee0552@example.com,+1-555-1552,Sales,Sales Executive,2026-09-18,Active,69300.0,Female,31,1.4,Master of Science,New York,3,True,0.2,3.8,False
+WFI-0553,Diya Mehta,employee0553@example.com,+1-555-1553,Product,Product Manager,2020-10-24,Active,123400.0,Female,39,7.4,Bachelor of Technology,Bengaluru,3,False,6.1,3.1,False
+WFI-0554,Kabir Singh,employee0554@example.com,+1-555-1554,Product,Associate Product Manager,2024-04-25,On Leave,99500.0,Non-binary,30,3.9,Bachelor of Science,Remote,4,False,2.6,1.2,False
+WFI-0555,Ananya Rao,employee0555@example.com,+1-555-1555,Product,Business Analyst,2025-01-06,Active,116200.0,Male,34,7.9,PhD,London,4,True,1.9,5,False
+WFI-0556,Riya Desai,employee0556@example.com,+1-555-1556,Sales,Account Manager,2026-01-06,On Leave,66800.0,Male,26,0.9,MBA,Bengaluru,4,False,0.9,5,False
+WFI-0557,Arnav Verma,employee0557@example.com,+1-555-1557,Finance,Payroll Specialist,2023-08-13,Active,115000.0,Male,42,11.3,MBA,London,1,False,3.3,5,False
+WFI-0558,Sanya Nair,employee0558@example.com,+1-555-1558,Human Resources,People Operations Lead,2025-10-25,Active,89400.0,Non-binary,36,8.9,Bachelor of Technology,Toronto,3,False,1.1,4.0,False
+WFI-0559,Vivaan Chatterjee,employee0559@example.com,+1-555-1559,Finance,Finance Manager,2017-01-06,Active,123400.0,Female,37,11.6,PhD,Bengaluru,3,False,9.9,4.9,False
+WFI-0560,Ira Iyer,employee0560@example.com,+1-555-1560,Finance,Accountant,2018-08-13,Active,120200.0,Male,37,10.8,Bachelor of Arts,Austin,4,False,8.3,2.9,False
+WFI-0561,Reyansh Bose,employee0561@example.com,+1-555-1561,Operations,Operations Executive,2023-04-26,Active,74000.0,Female,35,4.7,Master of Science,Austin,3,True,3.6,3.2,False
+WFI-0562,Nisha Patel,employee0562@example.com,+1-555-1562,Design,UX Designer,2023-02-12,Active,94500.0,Male,28,4.6,Bachelor of Science,Toronto,4,True,3.8,4.0,False
+WFI-0563,Kiran Kapoor,employee0563@example.com,+1-555-1563,Product,Associate Product Manager,2026-02-11,Terminated,92000.0,Male,30,2.4,Master of Science,Bengaluru,3,True,0.8,5,True
+WFI-0564,Aarav Sharma,employee0564@example.com,+1-555-1564,Customer Success,Support Specialist,2023-02-12,Active,93900.0,Male,39,10.0,Master of Science,New York,4,False,3.8,4.9,False
+WFI-0565,Diya Mehta,employee0565@example.com,+1-555-1565,Finance,Finance Manager,2023-06-01,Active,100400.0,Male,32,6.5,PhD,Remote,3,True,3.5,4.0,False
+WFI-0566,Kabir Singh,employee0566@example.com,+1-555-1566,Customer Success,Customer Success Lead,2020-08-12,Active,94600.0,Female,34,9.5,PhD,Bengaluru,3,False,6.3,3.0,False
+WFI-0567,Ananya Rao,employee0567@example.com,+1-555-1567,Finance,Accountant,2023-10-25,Active,91800.0,Male,36,3.1,Bachelor of Arts,New York,4,False,3.1,2.2,False
+WFI-0568,Riya Desai,employee0568@example.com,+1-555-1568,Data & Analytics,Business Intelligence Analyst,2025-08-13,Terminated,99600.0,Male,37,5.4,PhD,London,1,False,1.3,4.9,True
+WFI-0569,Arnav Verma,employee0569@example.com,+1-555-1569,Customer Success,Support Specialist,2026-09-18,Terminated,83900.0,Female,28,2.9,Bachelor of Arts,London,2,True,0.2,2.9,True
+WFI-0570,Sanya Nair,employee0570@example.com,+1-555-1570,Data & Analytics,Data Analyst,2022-09-18,Terminated,110400.0,Female,39,7.0,Master of Science,Remote,2,False,4.2,1.9,True
+WFI-0571,Vivaan Chatterjee,employee0571@example.com,+1-555-1571,Finance,Financial Analyst,2020-07-07,Active,107100.0,Male,33,6.4,PhD,Remote,4,False,6.4,3.9,False
+WFI-0572,Ira Iyer,employee0572@example.com,+1-555-1572,Finance,Financial Analyst,2022-02-11,Terminated,100000.0,Female,34,5.8,Master of Science,San Francisco,1,False,4.8,1,True
+WFI-0573,Reyansh Bose,employee0573@example.com,+1-555-1573,Finance,Financial Analyst,2024-10-24,Active,83200.0,Female,29,2.9,PhD,Remote,4,False,2.1,1.9,False
+WFI-0574,Nisha Patel,employee0574@example.com,+1-555-1574,Engineering,QA Engineer,2025-01-06,On Leave,92300.0,Female,32,1.9,Bachelor of Arts,San Francisco,4,False,1.9,5,False
+WFI-0575,Kiran Kapoor,employee0575@example.com,+1-555-1575,Marketing,Marketing Executive,2026-09-18,Terminated,73900.0,Female,34,1.5,MBA,London,2,False,0.2,3.2,True
+WFI-0576,Aarav Sharma,employee0576@example.com,+1-555-1576,Customer Success,Customer Success Manager,2024-02-12,Active,79200.0,Female,35,2.8,PhD,Remote,4,False,2.8,2.8,False
+WFI-0577,Diya Mehta,employee0577@example.com,+1-555-1577,Finance,Finance Manager,2021-09-18,On Leave,108400.0,Male,39,6.4,Bachelor of Arts,Toronto,3,False,5.2,3.0,False
+WFI-0578,Kabir Singh,employee0578@example.com,+1-555-1578,Operations,Operations Executive,2023-09-19,Active,89300.0,Male,38,8.9,Bachelor of Arts,Toronto,4,False,3.2,3.8,False
+WFI-0579,Ananya Rao,employee0579@example.com,+1-555-1579,Operations,Operations Manager,2022-07-07,Active,72300.0,Male,32,4.4,PhD,New York,4,True,4.4,4.9,False
+WFI-0580,Riya Desai,employee0580@example.com,+1-555-1580,Design,UX Designer,2025-08-13,Active,69000.0,Male,26,1.3,Master of Science,Toronto,4,False,1.3,5,False
+WFI-0581,Arnav Verma,employee0581@example.com,+1-555-1581,Design,Product Designer,2026-11-30,Active,81700.0,Female,26,0,Master of Science,London,4,True,0,4.0,False
+WFI-0582,Sanya Nair,employee0582@example.com,+1-555-1582,Sales,Sales Executive,2026-09-18,Terminated,86900.0,Male,34,6.6,Bachelor of Science,New York,1,True,0.2,3.2,True
+WFI-0583,Vivaan Chatterjee,employee0583@example.com,+1-555-1583,Product,Associate Product Manager,2019-06-01,Active,119200.0,Female,39,9.0,Bachelor of Arts,Toronto,3,False,7.5,3.9,False
+WFI-0584,Ira Iyer,employee0584@example.com,+1-555-1584,Sales,Sales Executive,2026-09-18,Active,81200.0,Non-binary,37,3.3,Bachelor of Arts,Remote,4,False,0.2,3.9,False
+WFI-0585,Reyansh Bose,employee0585@example.com,+1-555-1585,Human Resources,People Operations Lead,2025-08-13,Terminated,84400.0,Male,33,3.0,MBA,Toronto,4,True,1.3,3.0,True
+WFI-0586,Nisha Patel,employee0586@example.com,+1-555-1586,Sales,Business Development Manager,2025-06-01,Active,90500.0,Male,37,8.2,Bachelor of Technology,Remote,4,False,1.5,4.1,False
+WFI-0587,Kiran Kapoor,employee0587@example.com,+1-555-1587,Marketing,Content Strategist,2019-12-01,Terminated,118600.0,Male,34,10.1,Master of Science,London,2,False,7.0,3.1,True
+WFI-0588,Aarav Sharma,employee0588@example.com,+1-555-1588,Finance,Payroll Specialist,2023-08-13,Active,93500.0,Male,31,3.8,Bachelor of Science,Toronto,3,False,3.3,3.1,False
+WFI-0589,Diya Mehta,employee0589@example.com,+1-555-1589,Design,UX Designer,2021-09-18,Terminated,108200.0,Male,37,9.6,Bachelor of Science,New York,2,False,5.2,2.9,True
+WFI-0590,Kabir Singh,employee0590@example.com,+1-555-1590,Marketing,Content Strategist,2022-07-07,Active,86100.0,Female,34,8.4,Bachelor of Technology,Bengaluru,3,False,4.4,3.8,False
+WFI-0591,Ananya Rao,employee0591@example.com,+1-555-1591,Design,UI Designer,2026-04-25,Active,95100.0,Female,34,5.1,Bachelor of Science,Remote,2,False,0.6,3.9,False
+WFI-0592,Riya Desai,employee0592@example.com,+1-555-1592,Product,Product Owner,2026-02-11,Active,116600.0,Male,39,6.8,PhD,Remote,3,False,0.8,3.1,False
+WFI-0593,Arnav Verma,employee0593@example.com,+1-555-1593,Product,Product Owner,2022-09-18,Active,113200.0,Male,38,6.8,Bachelor of Arts,San Francisco,3,False,4.2,2.1,False
+WFI-0594,Sanya Nair,employee0594@example.com,+1-555-1594,Product,Business Analyst,2019-02-12,On Leave,144100.0,Non-binary,36,11.8,Master of Science,Bengaluru,3,False,7.8,2.9,False
+WFI-0595,Vivaan Chatterjee,employee0595@example.com,+1-555-1595,Customer Success,Customer Success Manager,2026-09-18,Active,85300.0,Male,32,5.4,MBA,San Francisco,4,True,0.2,1.9,False
+WFI-0596,Ira Iyer,employee0596@example.com,+1-555-1596,Customer Success,Support Specialist,2020-10-24,On Leave,98800.0,Female,41,7.1,MBA,Remote,3,False,6.1,3.9,False
+WFI-0597,Reyansh Bose,employee0597@example.com,+1-555-1597,Product,Product Owner,2023-01-06,Active,117700.0,Male,30,3.9,MBA,Austin,4,True,3.9,3.0,False
+WFI-0598,Nisha Patel,employee0598@example.com,+1-555-1598,Design,Design Lead,2026-09-18,Active,106900.0,Female,40,7.3,Bachelor of Technology,Austin,4,True,0.2,3.2,False
+WFI-0599,Kiran Kapoor,employee0599@example.com,+1-555-1599,Product,Associate Product Manager,2017-07-07,Terminated,154800.0,Female,50,25,PhD,Bengaluru,2,True,9.4,3.9,True
+WFI-0600,Aarav Sharma,employee0600@example.com,+1-555-1600,Data & Analytics,Analytics Manager,2025-04-25,Active,80300.0,Male,26,1.6,Bachelor of Science,London,4,False,1.6,2.2,False
+WFI-0601,Diya Mehta,employee0601@example.com,+1-555-1601,Data & Analytics,Data Engineer,2021-09-18,Active,108500.0,Non-binary,36,6.4,Bachelor of Arts,Austin,2,False,5.2,4.2,False
+WFI-0602,Kabir Singh,employee0602@example.com,+1-555-1602,Engineering,Software Engineer,2020-09-18,Terminated,101400.0,Female,39,7.3,Bachelor of Arts,Austin,3,True,6.2,3.1,True
+WFI-0603,Ananya Rao,employee0603@example.com,+1-555-1603,Sales,Sales Executive,2022-02-11,Active,104200.0,Female,37,7.4,PhD,Austin,2,False,4.8,1.1,False
+WFI-0604,Riya Desai,employee0604@example.com,+1-555-1604,Design,Design Lead,2026-09-18,Active,94400.0,Male,31,6.8,MBA,San Francisco,3,False,0.2,3.0,False
+WFI-0605,Arnav Verma,employee0605@example.com,+1-555-1605,Marketing,Content Strategist,2025-03-20,Active,103600.0,Female,36,8.2,MBA,Bengaluru,1,False,1.7,4.1,False
+WFI-0606,Sanya Nair,employee0606@example.com,+1-555-1606,Customer Success,Customer Success Lead,2024-03-19,Terminated,85300.0,Female,34,6.5,Bachelor of Science,London,1,True,2.7,3.1,True
+WFI-0607,Vivaan Chatterjee,employee0607@example.com,+1-555-1607,Design,Design Lead,2022-04-25,Active,109800.0,Female,36,9.0,Bachelor of Technology,Remote,3,True,4.6,2.8,False
+WFI-0608,Ira Iyer,employee0608@example.com,+1-555-1608,Sales,Business Development Manager,2026-08-13,Active,111400.0,Male,39,12.9,MBA,San Francisco,1,True,0.3,2.9,False
+WFI-0609,Reyansh Bose,employee0609@example.com,+1-555-1609,Design,UX Designer,2026-09-18,Active,97700.0,Male,34,6.0,PhD,San Francisco,3,False,0.2,3.2,False
+WFI-0610,Nisha Patel,employee0610@example.com,+1-555-1610,Finance,Finance Manager,2024-07-07,Active,85900.0,Female,30,2.4,PhD,San Francisco,3,False,2.4,3.1,False
+WFI-0611,Kiran Kapoor,employee0611@example.com,+1-555-1611,Engineering,DevOps Engineer,2022-02-11,Active,147200.0,Male,44,15.8,MBA,New York,3,False,4.8,4.1,False
+WFI-0612,Aarav Sharma,employee0612@example.com,+1-555-1612,Customer Success,Support Specialist,2022-11-30,Active,115300.0,Male,37,12.1,Bachelor of Technology,Bengaluru,4,False,4.0,3.0,False
+WFI-0613,Diya Mehta,employee0613@example.com,+1-555-1613,Data & Analytics,Data Engineer,2022-01-06,Active,111700.0,Male,34,8.2,Bachelor of Arts,Bengaluru,4,False,4.9,2.8,False
+WFI-0614,Kabir Singh,employee0614@example.com,+1-555-1614,Customer Success,Support Specialist,2026-09-18,Terminated,79300.0,Female,32,6.4,Bachelor of Science,Austin,3,False,0.2,4.1,True
+WFI-0615,Ananya Rao,employee0615@example.com,+1-555-1615,Sales,Sales Manager,2025-06-01,Active,67000.0,Male,34,1.5,Bachelor of Arts,Austin,4,False,1.5,3.1,False
+WFI-0616,Riya Desai,employee0616@example.com,+1-555-1616,Sales,Sales Manager,2024-01-06,Active,123300.0,Prefer not to say,46,12.4,MBA,Bengaluru,4,True,2.9,3.1,False
+WFI-0617,Arnav Verma,employee0617@example.com,+1-555-1617,Finance,Accountant,2017-08-13,On Leave,113400.0,Male,36,9.8,MBA,San Francisco,3,True,9.3,2.1,False
+WFI-0618,Sanya Nair,employee0618@example.com,+1-555-1618,Human Resources,HR Manager,2022-08-13,Active,95700.0,Male,39,9.9,PhD,San Francisco,3,True,4.3,3.2,False
+WFI-0619,Vivaan Chatterjee,employee0619@example.com,+1-555-1619,Finance,Payroll Specialist,2020-09-18,Active,100100.0,Female,38,8.5,MBA,Remote,2,False,6.2,2.8,False
+WFI-0620,Ira Iyer,employee0620@example.com,+1-555-1620,Data & Analytics,Business Intelligence Analyst,2020-05-31,Active,117300.0,Male,43,11.7,PhD,San Francisco,2,False,6.5,4.2,False
+WFI-0621,Reyansh Bose,employee0621@example.com,+1-555-1621,Marketing,Marketing Manager,2026-10-25,Active,72200.0,Female,30,0.1,Master of Science,San Francisco,3,False,0.1,2.9,False
+WFI-0622,Nisha Patel,employee0622@example.com,+1-555-1622,Finance,Accountant,2026-02-11,Active,90300.0,Male,36,2.7,Bachelor of Science,Remote,3,True,0.8,3.1,False
+WFI-0623,Kiran Kapoor,employee0623@example.com,+1-555-1623,Customer Success,Customer Success Lead,2026-09-18,Terminated,102400.0,Female,34,9.8,Bachelor of Science,Bengaluru,4,False,0.2,2.8,True
+WFI-0624,Aarav Sharma,employee0624@example.com,+1-555-1624,Product,Product Owner,2018-10-25,Active,133300.0,Male,39,8.9,Bachelor of Technology,London,2,False,8.1,5,False
+WFI-0625,Diya Mehta,employee0625@example.com,+1-555-1625,Human Resources,Talent Acquisition Specialist,2026-09-18,Active,97900.0,Male,37,7.0,Bachelor of Arts,Austin,4,False,0.2,3.0,False
+WFI-0626,Kabir Singh,employee0626@example.com,+1-555-1626,Customer Success,Customer Success Lead,2026-08-13,Active,68000.0,Male,28,0.3,MBA,Bengaluru,3,False,0.3,4.1,False
+WFI-0627,Ananya Rao,employee0627@example.com,+1-555-1627,Finance,Finance Manager,2026-09-18,Active,90300.0,Female,35,5.3,Bachelor of Science,Austin,2,False,0.2,1.1,False
+WFI-0628,Riya Desai,employee0628@example.com,+1-555-1628,Marketing,Content Strategist,2022-09-18,Active,120100.0,Male,40,12.5,Bachelor of Technology,Toronto,1,False,4.2,4.0,False
+WFI-0629,Arnav Verma,employee0629@example.com,+1-555-1629,Customer Success,Support Specialist,2022-09-18,Active,91200.0,Female,37,6.6,Bachelor of Science,San Francisco,2,True,4.2,3.0,False
+WFI-0630,Sanya Nair,employee0630@example.com,+1-555-1630,Finance,Accountant,2026-09-18,Active,74700.0,Male,34,2.6,PhD,New York,3,False,0.2,2.8,False
+WFI-0631,Vivaan Chatterjee,employee0631@example.com,+1-555-1631,Sales,Business Development Manager,2026-09-18,Active,81500.0,Female,33,2.0,MBA,San Francisco,3,False,0.2,3.0,False
+WFI-0632,Ira Iyer,employee0632@example.com,+1-555-1632,Data & Analytics,Analytics Manager,2025-03-20,Terminated,81800.0,Non-binary,32,1.7,Bachelor of Arts,London,3,False,1.7,1,True
+WFI-0633,Reyansh Bose,employee0633@example.com,+1-555-1633,Operations,Process Analyst,2023-04-26,Terminated,73600.0,Female,35,3.6,Bachelor of Science,Bengaluru,4,False,3.6,2.9,True
+WFI-0634,Nisha Patel,employee0634@example.com,+1-555-1634,Design,Product Designer,2025-07-07,Active,83700.0,Female,27,3.9,Master of Science,San Francisco,4,False,1.4,2.9,False
+WFI-0635,Kiran Kapoor,employee0635@example.com,+1-555-1635,Human Resources,Talent Acquisition Specialist,2022-04-25,Terminated,78700.0,Female,33,4.6,Bachelor of Arts,Bengaluru,3,True,4.6,4.0,True
+WFI-0636,Aarav Sharma,employee0636@example.com,+1-555-1636,Sales,Account Manager,2021-01-06,Active,98400.0,Female,43,10.5,Master of Science,London,4,True,5.9,4.9,False
+WFI-0637,Diya Mehta,employee0637@example.com,+1-555-1637,Engineering,Engineering Manager,2021-02-11,Terminated,138100.0,Male,36,10.9,Master of Science,Bengaluru,4,True,5.8,4.0,True
+WFI-0638,Kabir Singh,employee0638@example.com,+1-555-1638,Human Resources,Talent Acquisition Specialist,2019-03-20,Active,111000.0,Female,35,10.7,Master of Science,Bengaluru,3,True,7.7,4.0,False
+WFI-0639,Ananya Rao,employee0639@example.com,+1-555-1639,Customer Success,Customer Success Lead,2026-11-30,Active,60900.0,Female,25,0,Master of Science,Bengaluru,4,False,0,4.1,False
+WFI-0640,Riya Desai,employee0640@example.com,+1-555-1640,Sales,Business Development Manager,2026-11-30,Terminated,76500.0,Female,24,0,Master of Science,San Francisco,2,True,0,3.1,True
+WFI-0641,Arnav Verma,employee0641@example.com,+1-555-1641,Human Resources,HR Manager,2026-09-18,Terminated,91700.0,Prefer not to say,38,5.0,Bachelor of Science,New York,4,False,0.2,3.9,True
+WFI-0642,Sanya Nair,employee0642@example.com,+1-555-1642,Operations,Process Analyst,2025-11-30,Terminated,92500.0,Female,35,6.5,Bachelor of Arts,Toronto,4,True,1.0,2.8,True
+WFI-0643,Vivaan Chatterjee,employee0643@example.com,+1-555-1643,Customer Success,Customer Success Lead,2021-07-07,Terminated,106600.0,Female,36,8.5,Bachelor of Technology,Toronto,3,True,5.4,5,True
+WFI-0644,Ira Iyer,employee0644@example.com,+1-555-1644,Customer Success,Support Specialist,2025-04-25,Terminated,82000.0,Male,37,6.5,Bachelor of Arts,London,1,False,1.6,2.1,True
+WFI-0645,Reyansh Bose,employee0645@example.com,+1-555-1645,Customer Success,Customer Success Lead,2022-09-18,Active,95900.0,Female,34,8.4,Bachelor of Science,Austin,4,False,4.2,1.9,False
+WFI-0646,Nisha Patel,employee0646@example.com,+1-555-1646,Marketing,SEO Specialist,2026-09-18,Active,102500.0,Female,42,11.0,Bachelor of Science,Bengaluru,3,False,0.2,4.1,False
+WFI-0647,Kiran Kapoor,employee0647@example.com,+1-555-1647,Design,Product Designer,2025-06-01,Active,68200.0,Male,29,1.5,Master of Science,Austin,2,False,1.5,3.0,False
+WFI-0648,Aarav Sharma,employee0648@example.com,+1-555-1648,Design,Product Designer,2024-08-12,Terminated,90800.0,Male,31,6.1,PhD,New York,2,False,2.3,3.9,True
+WFI-0649,Diya Mehta,employee0649@example.com,+1-555-1649,Sales,Sales Manager,2026-02-11,Terminated,70600.0,Female,29,0.8,Bachelor of Science,Bengaluru,4,False,0.8,5,True
+WFI-0650,Kabir Singh,employee0650@example.com,+1-555-1650,Data & Analytics,Data Engineer,2026-06-01,Active,112800.0,Female,36,7.9,MBA,San Francisco,4,False,0.5,2.8,False

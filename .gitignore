@@ -1,0 +1,12 @@
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.env
+data/*.db
+data/demo_credentials.txt
+ml_models/*.joblib
+frontend/dist/
+.pytest_cache/
+*.log
+.DS_Store
